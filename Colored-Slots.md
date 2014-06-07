@@ -28,6 +28,6 @@ Here is the example configuration for the picture above:
         Protocol: 999
     Personalized:
       Version:
-        # Add the name to it:
+        # Add the player's name to before the slots!
         Name:
         - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
