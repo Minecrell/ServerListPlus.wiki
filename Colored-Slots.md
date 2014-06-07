@@ -14,3 +14,20 @@ Adding colored slots using ServerListPlus is actually really easy! As already me
 3. After that you still need to make up to date clients display the colored slots, for that you change the protocol version to a higher number (for example 999) by setting it to `Protocol`.
 
 ## Example
+Here is the example configuration for the picture above:
+
+    Default:
+      Description:
+      - |-
+        &aA Minecraft Network
+        &bWe have updated our server to Minecraft &l1.7&b!
+      Version:
+        # Colored slots formattings. Use placeholders '%online%' and '%max%'!
+        Name:
+        - '&c&l%online%&6/&c&l%max%'
+        Protocol: 999
+    Personalized:
+      Version:
+        # Add the name to it:
+        Name:
+        - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
