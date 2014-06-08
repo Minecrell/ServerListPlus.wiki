@@ -1,1 +1,1 @@
-# ServerListPlus Wiki
+## ServerListPlus Wiki
