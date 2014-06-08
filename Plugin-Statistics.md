@@ -10,3 +10,5 @@ These are the statistical information collected from your server:
     - Operating system name, version and architecture.
     - Number of cores.
     - Java version.
+
+![](http://i.mcstats.org/ServerListPlus/Global+Statistics.borderless.png)
