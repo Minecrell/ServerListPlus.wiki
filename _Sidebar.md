@@ -1,2 +1,2 @@
 ## ServerListPlus Wiki
-- [Home](/)
+- [Home](Home)
