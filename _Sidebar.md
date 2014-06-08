@@ -4,4 +4,5 @@
 - [Configuration](Configuration)
     - [Basics](Basics)
     - [Colored Slots](Colored-Slots)
+    - [Examples](Examples)
 - [Plugin Statistics](Plugin-Statistics)
