@@ -15,19 +15,20 @@ Adding colored slots using ServerListPlus is actually really easy! As already me
 
 ## Example
 Here is the example configuration for the picture above:
-
-    Default:
-      Description:
-      - |-
-        &aA Minecraft Network
-        &bWe have updated our server to Minecraft &l1.7&b!
-      Version:
-        # Colored slots formattings. Use placeholders '%online%' and '%max%'!
-        Name:
-        - '&c&l%online%&6/&c&l%max%'
-        Protocol: 999
-    Personalized:
-      Version:
-        # Add the player's name before the slots!
-        Name:
-        - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
+```yaml
+Default:
+  Description:
+  - |-
+    &aA Minecraft Network
+    &bWe have updated our server to Minecraft &l1.7&b!
+  Version:
+    # Colored slots formattings. Use placeholders '%online%' and '%max%'!
+    Name:
+    - '&c&l%online%&6/&c&l%max%'
+    Protocol: 999
+Personalized:
+  Version:
+    # Add the player's name before the slots!
+    Name:
+    - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
+```
