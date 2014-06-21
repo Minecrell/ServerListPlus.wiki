@@ -14,7 +14,7 @@ Adding colored slots using ServerListPlus is actually really easy! As already me
 3. After that you still need to make up to date clients display the colored slots, for that you change the protocol version to a higher number (for example 999) by setting it to `Protocol`.
 
 ## Example
-Here is the example configuration for the picture above:
+Here is an example configuration for the picture above:
 ```yaml
 Default:
   Description:
