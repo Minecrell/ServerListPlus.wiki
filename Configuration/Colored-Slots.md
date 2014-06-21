@@ -25,7 +25,8 @@ Default:
     # Colored slots formattings. Use placeholders '%online%' and '%max%'!
     Name:
     - '&c&l%online%&6/&c&l%max%'
-    Protocol: 999 # We use a high protocol version here so the client will display the colored slots!
+    # We use a high protocol version here so the client will display the colored slots!
+    Protocol: 999
 Personalized:
   Version:
     # Add the player's name before the slots!
