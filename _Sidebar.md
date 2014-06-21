@@ -1,10 +1,10 @@
 ## ServerListPlus Wiki
-- [Home](Home) (TODO)
-- [Introduction](Introduction) (TODO)
-- [Features](Features) (TODO)
-- [Configuration](Configuration) (TODO)
-    - [Basics](Basics) (TODO)
+- [Home](Home) <sup>TODO</sup>
+- [Introduction](Introduction) <sup>TODO</sup>
+- [Features](Features) <sup>TODO</sup>
+- [Configuration](Configuration) <sup>TODO</sup>
+    - [Basics](Basics) <sup>TODO</sup>
     - [Colored Slots](Colored-Slots)
-    - [Favicons](Favicons) (TODO)
-    - [Examples](Examples) (TODO)
+    - [Favicons](Favicons) <sup>TODO</sup>
+    - [Examples](Examples) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
