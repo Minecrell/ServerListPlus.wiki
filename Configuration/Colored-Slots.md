@@ -22,14 +22,14 @@ Default:
     &aA Minecraft Network
     &bWe have updated our server to Minecraft &l1.7&b!
   Version:
-    # Colored slots formattings. Use placeholders '%online%' and '%max%'!
+    # Colored slots formatting. You can use the placeholders '%online%' and '%max%'!
     Name:
     - '&c&l%online%&6/&c&l%max%'
     # We use a high protocol version here so the client will display the colored slots!
     Protocol: 999
 Personalized:
   Version:
-    # Add the player's name before the slots!
+    # If we know the player's name we add it in front of the slots!
     Name:
     - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
 ```
