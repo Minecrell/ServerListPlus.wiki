@@ -4,7 +4,7 @@ As of ServerListPlus v3.1, the plugin allows colorizing the player slots in your
 
 While configuring ServerListPlus to colorize your slots is quite easy, using that feature has also some really major downsides:
 - **Your server status version will be changed:** The colored slots are using the transmitted version name that is normally only displayed if you use an outdated client. To get them displayed on all clients, the protocol version is also changed so the client thinks the server is using a newer version. This does not affect anything ingame, but the client will display `Client out of date` when hovering the ping icon in the server list.
-  - **Please note that this does also affect server lists!** Some server lists are using the status ping to display the correct Minecraft version the server is running. Using this feature will probably display your player count instead of the real Minecraft version.
+  - **Please note that this does also affect server lists!** Some server lists are using the status ping to display the correct Minecraft version the server is running. Using this feature will probably display your colored player count instead of the real Minecraft version.
 
 ## Configuration
 Adding colored slots using ServerListPlus is actually really easy! As already mentioned, they are using the version name that is only displayed when the client or server is outdated. The new version added support for changing it together with new player count placeholders - together they make the colored slots in the server list.
@@ -25,7 +25,7 @@ Default:
     # Colored slots formattings. Use placeholders '%online%' and '%max%'!
     Name:
     - '&c&l%online%&6/&c&l%max%'
-    Protocol: 999
+    Protocol: 999 # We use a high protocol version here so the client will display the colored slots!
 Personalized:
   Version:
     # Add the player's name before the slots!
