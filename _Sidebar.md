@@ -5,5 +5,6 @@
 - [Configuration](Configuration)
     - [Basics](Basics)
     - [Colored Slots](Colored-Slots)
+    - [Favicons](Favicons)
     - [Examples](Examples)
 - [Plugin Statistics](Plugin-Statistics)
