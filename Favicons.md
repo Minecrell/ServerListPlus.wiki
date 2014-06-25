@@ -9,4 +9,8 @@ Setting up the favicons is not really different from anything else in the config
 - `Files` - Load the directly from their files names. You can use absolute or relative paths, or just the file name if you put them into the plugin folder.
 - `Folders` - Search for favicons in the specified folder. If you also want to search in sub folders you need to enable `RecursiveFolderSearch` in the plugin configuration.
 - `URLs` - Load the favicons from somewhere in the Internet with an specified URL.
-- `Encoded` - Load the favicons directly from the configuration encoded using [Base64](http://de.wikipedia.org/wiki/Base64)
+- `Encoded` - Load the favicons directly from the configuration encoded using [Base64](http://de.wikipedia.org/wiki/Base64).
+
+Of course you can add multiple sources so one favicon is randomly chosen. If you want to personalize your favicon you can use the already everywhere else available placeholder `%player%` inside the source.
+
+# Examples
