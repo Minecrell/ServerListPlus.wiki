@@ -7,4 +7,4 @@
     - [Custom Slots](Custom-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
-- [Plugin Slustistics](Plugin-Statistics)
+- [Plugin Statistics](Plugin-Statistics)
