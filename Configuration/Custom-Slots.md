@@ -12,7 +12,7 @@ While configuring the custom player slot format is quite easy, using that featur
 - **The Minecraft client will display the server as outdated.** This includes the red icon as seen in the example above. If they hover the icon it will display `Client out of date`. There is no way to fix that from the plugin - Mojang would need to fix that in the client.
 
 ## Configuration
-> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](TODO) for older versions of the plugin. (Updating is recommended.)
+> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](https://github.com/Minecrell/ServerListPlus/wiki/Custom-Slots/e39b6d6a0d86f4d90f313b1b0c76f6b1154afac8) for older versions of the plugin. (Updating is recommended.)
 
 You can customize your player slot format in the `Players` section of your server status configuration. Add  `Slots` there with a list of player slots format you want to use. If you add multiple ones then one is randomly chosen.
 
