@@ -1,36 +1,102 @@
-As of ServerListPlus v3.2, you can add multiple (randomly chosen) favicons to you server status. The plugin can load them from different sources, for example files, folders or URLs. Here is a small example:
+> **Contents:**  [Introduction](#top) | [Favicon Sources](#favicon-sources) | [Configuration](#configuration) | [Player Heads](#player-heads) | [Additional Examples](#additional-examples)
 
-![](http://i.imgur.com/fZUIq2U.png)
+As of [ServerListPlus v3.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2), you can add multiple (randomly chosen) favicons to you server status. The plugin can load them from different sources, for example files, folders or URLs. Here is an example:
 
-As you can see, Notch's head is displayed there. Personalization of favicons is also possible if you use an avatar service like [Minotar](https://minotar.net/).
+![](http://i.imgur.com/ADDC8pr.png)
+
+As you can see, Notch's head is displayed there. You can use the player's head as your favicon - refer to [Player Heads](#player-heads) for more information about this feature.
+
+## Favicon Sources
+ServerListPlus can load the plugin from a lot of different sources.
+
+- `Files` - Load from a specified file name or file path. Supported formats: `.png` (recommended), `.jpg`, `.bmp`, `.gif` (not animated)
+- `Folders` - Search for favicon images in the specified folder. 
+- `URLs` - Load from the Internet using a specified URL.
+- `Heads` - Load favicon using a skin name. See [Player Heads](#player-heads) for more information. <sup>[v3.2.2+](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2)</sup>
+- `Helms` - Works like `Heads` but adds the helm to the favicon additionally. <sup>[v3.2.2+](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2)</sup>
+- `Encoded` - _Advanced use only._ Embed favicons directly into your configuration as [Base64](http://de.wikipedia.org/wiki/Base64) encoded image string.
 
 ## Configuration
-Before you start configuring your favicons, you should make sure you have a `server-icon.png` in your server root folder. It will be used when loading the favicons from the specified source fails, so make sure to have one if you don't want it to be empty then.
+The configuration of the favicons is done in the `Favicon` section of the server status configuration. You can add a new list with entries for all of the supported sources above. If you add multiple sources one will be randomly chosen. Please refer to [the examples](#additional-examples) for some examples.
 
-Setting up the favicons is not really different from anything else in the configuration. The favicons are configured in the `Favicon` section. There, you now have to choose where you want to load the favicons from. These favicon sources are supported:
-- `Files` - Load the directly from their files names. You can use absolute or relative paths, or just the file name if you put them into the plugin folder.
-- `Folders` - Search for favicons in the specified folder. If you also want to search in sub folders you need to enable `RecursiveFolderSearch` in the plugin configuration.
-- `URLs` - Load the favicons from somewhere in the Internet with an specified URL.
-- `Encoded` - Load the favicons directly from the configuration encoded using [Base64](http://de.wikipedia.org/wiki/Base64).
+There are also additional settings in the plugin configuration: <sup>[v3.2.2+](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2)</sup>
+- `RecursiveFolderSearch` - Also searches for favicons in sub folders when using the `Folders` source.
+- `SkinSource` - The URL where the plugin gets the Minecraft Skins. Mojang's URL by default.
+- `ResizeStrategy` - The plugin will resize too small or too big favicons by default (`SCALE`). If you don't want that set it to `NONE`.
 
-Of course you can add multiple sources so one favicon is randomly chosen. If you want to personalize your favicon you can use the already everywhere else available placeholder `%player%` inside the source.
+## Player Heads
+> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](TODO) for older versions of the plugin. (Updating is recommended.)
 
-## Examples
-```yaml
-Default:
-  Favicon:
-    # Load the favicon from the 'favicon.png' file from the plugin folder.
-    Files:
-    - favicon.png
-    # Use all favicons in the 'favicons' folder (inside the plugin folder).
-    Folders:
-    - favicons
-```
-### Personalized
-```yaml
-Personalized:
-  Favicon:
-    # You can also insert another avatar service here, just an example.
-    URLs:
-    - https://minotar.net/avatar/%player%/64.png
-```
+Do you want to use the head of the player as favicon? That's easy! You can do this directly without any additional third-party services!
+
+1. **Display the default head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
+  Add this to your `Default` configuration section:
+
+  ```yaml
+    Favicon:
+      Heads:
+      # char is the name of the default skin
+      - char
+  ```
+
+2. **Display the player's head as favicon!**  
+  Add this to your `Personalized` configuration section:
+
+  ```yaml
+    Favicon:
+      # Use the head of the player's skin
+      Heads:
+      - '%player%'
+  ```
+
+> **Note:** If you want to add the helm of the skin to the favicon you can use `Helms` instead of `Heads`.
+
+## Additional Examples
+Here are some additional examples of the favicon configuration so you can understand it better:
+
+- Use 2 randomly chosen favicons from `favicon1.png` and `favicon2.png` in the plugin folder.
+
+  ```yaml
+    Favicon:
+      # The file names here should be relative to the plugin folder.
+      Files:
+      - favicon1.png
+      - favicon2.png
+  ```
+
+- Load all favicon files from the `icons` folder of the plugin.
+
+  ```yaml
+    Favicon:
+      # The file names here should be relative to the plugin folder.
+      Folders:
+      - icons
+  ```
+
+- Display a perspective head of the player using [Cravatar.eu](http://cravatar.eu/).
+  
+  > **Note:** This service is not provided by us and is **not open source**. We have no control about the returned images.  
+**Use it at your own risk.**
+
+  ![](http://i.imgur.com/KczOmJB.png)
+
+  1. **Display the default perspective head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
+    Add this to your `Default` configuration section:
+
+    ```yaml
+      Favicon:
+        URLs:
+        # char is the name of the default skin
+        - http://cravatar.eu/head/char/64.png
+    ```
+
+  2. **Display the player's perspective head as favicon!**  
+    Add this to your `Personalized` configuration section:
+
+    ```yaml
+      Favicon:
+        URLs:
+        - http://cravatar.eu/head/%player%/64.png
+    ```
+
+  > **Note:** If you want to add the helm of the skin to the perspective head you can use `helmhead` in the URL instead of `head`.

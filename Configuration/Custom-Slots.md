@@ -1,35 +1,66 @@
-As of ServerListPlus v3.1, the plugin allows colorizing the player slots in your server status ping. An example can be found below, including personalization:
+> **Contents:** [Introduction](#top) | [Problems](#problems) | [Configuration](#configuration) | [Examples](#examples)
 
-![Colored slots example](http://i.imgur.com/WUrmJpo.png)
+As of [ServerListPlus v3.1](https://github.com/Minecrell/ServerListPlus/releases/tag/3.1), the plugin allows modifiying the format of the player slots in your server status ping. Here is an example:
 
-While configuring ServerListPlus to colorize your slots is quite easy, using that feature has also some really major downsides:
-- **Your server status version will be changed:** The colored slots are using the transmitted version name that is normally only displayed if you use an outdated client. To get them displayed on all clients, the protocol version is also changed so the client thinks the server is using a newer version. This does not affect anything ingame, but the client will display `Client out of date` when hovering the ping icon in the server list.
-  - **Please note that this does also affect server lists!** Some server lists are using the status ping to display the correct Minecraft version the server is running. Using this feature will probably display your colored player count instead of the real Minecraft version.
+![](http://i.imgur.com/oXoGrU0.png)
+
+## Problems
+
+While configuring the custom player slot format is quite easy, using that feature has also some downsides. If you want to use this feature, please take some minutes and make sure you understand them!
+
+- **Your server version will be changed!** The custom player slots are displayed at the place of the outdated server version. So it is basicly the same as pinging your server with an older client version. Some server lists may use it to display the Minecraft version of your server. _This will no longer work._
+- **The Minecraft client will display the server as outdated.** This includes the red icon as seen in the example above. If they hover the icon it will display `Client out of date`. There is no way to fix that from the plugin - Mojang would need to fix that in the client.
 
 ## Configuration
-Adding colored slots using ServerListPlus is actually really easy! As already mentioned, they are using the version name that is only displayed when the client or server is outdated. The new version added support for changing it together with new player count placeholders - together they make the colored slots in the server list.
+> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](TODO) for older versions of the plugin. (Updating is recommended.)
 
-1. Add a new section to your server status ping configuration, on the same level as `Description` and `Players` called `Version`.
-2. Inside this section you can modify the outdated version name by setting a list of slot formats to `Name`.
-3. After that you still need to make up to date clients display the colored slots, for that you change the protocol version to a higher number (for example 999) by setting it to `Protocol`.
+You can customize your player slot format in the `Players` section of your server status configuration. Add  `Slots` there with a list of player slots format you want to use. If you add multiple ones then one is randomly chosen.
 
-## Example
-Here is an example configuration for the picture above:
-```yaml
-Default:
-  Description:
-  - |-
-    &aA Minecraft Network
-    &bWe have updated our server to Minecraft &l1.7&b!
-  Version:
-    # Colored slots formatting. You can use the placeholders '%online%' and '%max%'!
-    Name:
-    - '&c&l%online%&6/&c&l%max%'
-    # We use a high protocol version here so the client will display the colored slots!
-    Protocol: 999
-Personalized:
-  Version:
-    # If we know the player's name we add it in front of the slots!
-    Name:
-    - '&eHey, %player%! &7» &c&l%online%&6/&c&l%max%'
-```
+To add the player count and maximum player count to your custom slot format you can use these placeholders (together with all of the others available in the configuration):
+
+- `%online%` - The current number of players on the server.
+- `%max%` - The maximum number of players allowed on the server.
+- `%player%` - The player's name (only if he has already logged in to the server one time!).
+
+## Examples
+- **Colorize your player slots!**
+
+  ![](http://i.imgur.com/oXoGrU0.png)
+
+  1. Add the slot formatting to your `Default` configuration section:
+    
+    ```yaml
+      Players:
+        Slots:
+        - '&7» &6&l%online%&c&l/&6&l%max%'
+    ```
+
+  2. _Optional._ Add a greeting to the player in front of the player slots:  
+    Add this to your `Personalized` configuration section:
+    
+    ```yaml
+      Players:
+        Slots:
+        - '&aHey, %player%! &7» &6&l%online%&c&l/&6&l%max%'
+    ```
+- **Hide your player slots!** There are two different ways how you can do it:
+  - _Safer but less customizable._ This one doesn't have the [problems](#problems) mentioned above. You should consider using it instead of the more customizable one. However, if you also want to use the player hover message you should use the other way instead as this is not possible using this one.
+  
+    ![](http://i.imgur.com/yVSsh2q.png)
+
+    Just set `Hidden` to `yes` or `true` in your `Players` configuration section and you're already done:
+
+    ```yaml
+      Players:
+        Hidden: yes
+    ```
+
+  - _More customizable._ This one is just an empty custom player slot format as described above.
+
+    ![](http://i.imgur.com/4Mr4X0p.png)
+
+    ```yaml
+      Players:
+        Slots:
+        - ''
+    ```
