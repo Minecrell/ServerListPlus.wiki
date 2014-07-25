@@ -1,1 +1,1 @@
-Moves to [Player Slots](Player-Slots).
+Moved to [Player Slots](Player-Slots).
