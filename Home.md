@@ -1,1 +1,1 @@
-Welcome to the ServerListPlus wiki!
+Welcome to the ServerListSlus wiki!
