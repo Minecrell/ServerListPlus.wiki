@@ -25,7 +25,7 @@ There are also additional settings in the plugin configuration: <sup>[v3.2.2+](h
 - `ResizeStrategy` - The plugin will resize too small or too big favicons by default (`SCALE`). If you don't want that set it to `NONE`.
 
 ## Player Heads
-> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](TODO) for older versions of the plugin. (Updating is recommended.)
+> Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](https://github.com/Minecrell/ServerListPlus/wiki/Favicons/c83662f96dff52d2884fb390cc8b9ac0184ea449) for older versions of the plugin. (Updating is recommended.)
 
 Do you want to use the head of the player as favicon? That's easy! You can do this directly without any additional third-party services!
 
