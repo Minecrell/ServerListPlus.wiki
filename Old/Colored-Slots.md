@@ -1,1 +1,1 @@
-Moved to page [Custom Slots](Custom-Slots).
+Moved to [Player Slots](Player-Slots).
