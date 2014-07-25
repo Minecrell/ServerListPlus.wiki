@@ -4,7 +4,7 @@
 - [Features](Features) <sup>TODO</sup>
 - [Configuration](Configuration) <sup>TODO</sup>
     - [Basics](Basics) <sup>TODO</sup>
-    - [Custom Slots](Custom-Slots)
+    - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
