@@ -1,6 +1,5 @@
 ## ServerListPlus Wiki
-- [Home](Home) <sup>TODO</sup>
-- [Introduction](Introduction) <sup>TODO</sup>
+- [Overview](Home) <sup>TODO</sup>
 - [Features](Features) <sup>TODO</sup>
 - [Configuration](Configuration) <sup>TODO</sup>
     - [General](General) <sup>TODO</sup>
