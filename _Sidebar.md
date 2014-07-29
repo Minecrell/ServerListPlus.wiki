@@ -1,4 +1,4 @@
-## ServerListPlus
+## ServerListPlus Wiki
 - [Home](Home) <sup>TODO</sup>
 - [Introduction](Introduction) <sup>TODO</sup>
 - [Features](Features) <sup>TODO</sup>
