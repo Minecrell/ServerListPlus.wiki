@@ -3,7 +3,7 @@
 - [Introduction](Introduction) <sup>TODO</sup>
 - [Features](Features) <sup>TODO</sup>
 - [Configuration](Configuration) <sup>TODO</sup>
-    - [Basics](Basics) <sup>TODO</sup>
+    - [General](General) <sup>TODO</sup>
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
