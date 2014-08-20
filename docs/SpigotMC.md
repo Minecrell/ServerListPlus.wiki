@@ -2,7 +2,6 @@
 
 ![](http://i.imgur.com/fZUIq2U.png)
 
-
 # Features
 - Custom status descriptions (MotD)!
 - Messages when a player hovers the player amount in the server list!
@@ -14,7 +13,6 @@
 - Use the heads of your players as favicon!
 - Use symbols or special characters directly by in your configuration without any escaping!
 - Supports both CraftBukkit/Spigot and BungeeCord!
-
 
 # Installation
 1.  Download the plugin and copy the plugin JAR to your CraftBukkit/Spigot or BungeeCord server.
@@ -41,4 +39,3 @@ If `/slp` doesn't work you can also use `/serverlistplus` instead. The permissio
 
 # Source
 The plugin is completely open source and released under the terms and conditions of the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0). You are free to redistribute and/or modify it to your likings, but please add a link to the [GitHub Page](http://git.io/slp) of the plugin and redistribute it under a compatible license.
-
