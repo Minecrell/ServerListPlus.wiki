@@ -7,5 +7,3 @@
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
-
-> Feel free to contribute to the Wiki!
