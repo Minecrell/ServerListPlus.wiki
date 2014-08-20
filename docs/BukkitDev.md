@@ -15,10 +15,6 @@
 - Use symbols or special characters directly by in your configuration without any escaping!
 - Supports both CraftBukkit/Spigot and BungeeCord!
 
-# Upcoming Features
-[ServerListPlus](http://git.io/slp) is not yet complete. You can find a lot of upcoming and/or planned features on the [GitHub issue tracker](http://git.io/slp-issues).
-
-
 # Installation
 1.  Download the plugin and copy the plugin JAR to your CraftBukkit/Spigot or BungeeCord server.
 2.  CraftBukkit/Spigot only: Download [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/) if you haven't installed it on your server already.
