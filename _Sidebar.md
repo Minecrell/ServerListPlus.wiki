@@ -2,7 +2,7 @@
 - [Overview](Home) <sup>TODO</sup>
 - [Features](Features) <sup>TODO</sup>
 - [Configuration](Configuration) <sup>TODO</sup>
-    - [Overview](Configuration-Overview) <sup>TODO</sup>
+    - [Overview](Configuration) <sup>TODO</sup>
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
