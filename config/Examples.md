@@ -24,7 +24,7 @@ Default:
         - &aMinigames: &e%online@games%/500 players online
         - &aPvP: &e%online@pvp%/250 players online
       
-      &aJoin now and play together with Dinnerbone ...
+      &aJoin now and play together with %random_player% ...
   Favicon:
     Heads:
     - char
