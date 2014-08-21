@@ -1,4 +1,5 @@
-> **Contents:** [Introduction](#top) | [Structure](#structure) | [Configuration](#configuration)   [Descriptions](#descriptions) | [Player Hover Messages](#player-hover-messages) | [Player Count](#player-count) | [Outdated Version](#outdated-version)
+> **Contents:** [Introduction](#top) | [Structure](#structure) | [Configuration](#configuration)  
+[Descriptions](#descriptions) | [Player Hover Messages](#player-hover-messages) | [Player Count](#player-count) | [Outdated Version](#outdated-version)
 
 The server status ping allows you to customize nearly all aspects of your server status ping. If you are looking for something complete, with most features used you can take a look at the [Features page](Features) with a complete example.
 
