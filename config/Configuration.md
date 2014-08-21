@@ -24,7 +24,7 @@ Like most configurations in the field of Bukkit and BungeeCord the plugin provid
     I'm fine, thanks!
   ```
 
-# Struct
+# Structure
 The configuration is divided into 3 different configuration parts, you can probably find them yourself:
 - `--- !Status` - The server status configuration, customize all features here.
 - `--- !Plugin` - General settings for the plugin. This includes options for favicons and the player tracking. They are explained in the comment above the section.
