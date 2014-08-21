@@ -6,5 +6,5 @@
     - [Placeholders](Placeholders) <sup>TODO</sup>
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
-    - [Example](Features)
+    - [Examples](Examples) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
