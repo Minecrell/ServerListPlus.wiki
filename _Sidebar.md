@@ -7,7 +7,7 @@
     - [Placeholders](Placeholders)
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
-    - [Virtual Hosts](Virtual-Hosts)
+    - [Virtual Hosts](Virtual-Hosts) <sup>TODO</sup>
     - [Examples](Examples)
 - [Developer API](API)
 - [Plugin Statistics](Plugin-Statistics)
