@@ -2,7 +2,7 @@
 
 As of [ServerListPlus v3.1](https://github.com/Minecrell/ServerListPlus/releases/tag/3.1), the plugin allows modifiying the format of the player slots in your server status ping. Here is an example:
 
-![](http://i.imgur.com/oXoGrU0.png)
+![](https://cloud.githubusercontent.com/assets/3035868/3996172/3cc81590-2932-11e4-800b-eb9be0b87890.png)
 
 ## Problems
 
@@ -25,7 +25,7 @@ To add the player count and maximum player count to your custom slot format you 
 ## Examples
 - **Colorize your player slots!**
 
-  ![](http://i.imgur.com/oXoGrU0.png)
+  ![](https://cloud.githubusercontent.com/assets/3035868/3996172/3cc81590-2932-11e4-800b-eb9be0b87890.png)
 
   1. Add the slot formatting to your `Default` configuration section:
     
