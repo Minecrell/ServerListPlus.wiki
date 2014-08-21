@@ -11,11 +11,11 @@ You can download the plugin from these official download sites:
 - [Development Builds](http://ci.minecrell.net/job/ServerListPlus/) (unstable, not recommended)
 
 # Installation
-1. Make sure you are either running an Bukkit/Spigot or BungeeCord server. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
-2. Download the plugin from one of [the locations listed above](#download) and copy it in your plugin folder.
-3. Restart your server to load the plugin.
-4. The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](Configuration) for more information.
-5. After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
+1.  Make sure you are either running an Bukkit/Spigot or BungeeCord servers. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
+2.  Download the plugin from one of [the locations listed above](#download) and copy it in your plugin folder.
+3.  Restart your server to load the plugin.
+4.  The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](Configuration) for more information.
+5.  After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
 
 # Commands & Permissions
 - `/slp` - Display an information page about the plugin and list all available commands.
