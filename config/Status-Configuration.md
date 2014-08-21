@@ -21,6 +21,8 @@ In each of the sections above you can customize your status features. We stay cl
 - [`Version`](#outdated-version) - change the displayed version if an outdated client pings your server.
 - [`Favicon`](Favicons) - use multiple server icons or display the player's head!
 
+You can add multiple entries for almost every feature to have one randomly chosen!
+
 # Descriptions
 Editing the status descriptions is probably the easiest feature in the configuration and an example is already included by default. It is pretty self-explaining:
 ```yaml
