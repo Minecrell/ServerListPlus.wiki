@@ -3,16 +3,18 @@
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 # Features
-- Custom status descriptions (MotD)!
-- Messages when a player hovers the player amount in the server list!
-- Change the displayed version when an outdated or newer client pings your server!
-- Change the displayed maximal player count in the status ping!
-- Load favicons from URLs or display a random icon from the configuration!
-- Multiple randomly chosen descriptions, favicons, maximal player counts, ...!
-- Personalize your status ping by adding the player's name!
-- Use the heads of your players as favicon!
+[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It allows you to customize:
+- [**Descriptions**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) (MotD)!
+- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or for example - use the player's head!
+- [**Maximum player count!**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
+- [**Custom player slot format!**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
+- [**Player Hover Message**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-hover-message): Display a message when a player hovers the player count in the server list!
+- [**Virtual/Forced Hosts**](https://github.com/Minecrell/ServerListPlus/wiki/Virtual-Hosts): Customize your server status ping depending on the IP used to ping your server!
+- Add multiple entries to choose a random one from your list!
+- Personalize your status ping by adding the player's name to your messages!
 - Use symbols or special characters directly by in your configuration without any escaping!
-- Supports both CraftBukkit/Spigot and BungeeCord!
+
+Please refer to the [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) for even more available features.
 
 # Installation
 1. Make sure you are either running an Bukkit/Spigot or BungeeCord servers. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
@@ -25,7 +27,7 @@
 You can download unsupported development builds on the [Jenkins Server](http://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
 
 # Configuration
-
+The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 
 # Commands & Permissions
 - `/slp` - Display an information page about the plugin and list all available commands.
