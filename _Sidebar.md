@@ -3,7 +3,8 @@
 - [Features](Features)
 - [Configuration](Configuration) <sup>TODO</sup>
     - [Overview](Configuration) <sup>TODO</sup>
+    - [Replacements](Replacements) <sup>TODO</sup>
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
-    - [Examples](Features)
+    - [Example](Features)
 - [Plugin Statistics](Plugin-Statistics)
