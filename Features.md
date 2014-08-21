@@ -4,19 +4,19 @@
 
 That's a full example of the server status ping configuration. It contains most of the provided features of the plugin. The plugin allows you to customize the following parts of the server status ping:
 
-- **Description** (previously also called MotD): that's the main text in the example above. You can use up to 2 lines of text.
-- **Favicon** (server icon): the icon on the left in the example. It's a 64x64 image you can configure in your configuration.
+- [**Description**](Status-Configuration#descriptions) (previously also called MotD): that's the main text in the example above. You can use up to 2 lines of text.
+- [**Favicon**](Favicons) (server icon): the icon on the left in the example. It's a 64x64 image you can configure in your configuration.
   - You can load them from multiple sources like files, URLs or you can use the player's head as your server icon!
-- **Player Count**: The number of players online and the maximum number of players allowed to join the server at one time on the right in the example. You can set a randomized range of maximum player counts in your configuration.
-- **Player Slots**: You can set your own format for the player slots, or just hide them completely. Custom colors, the player name in front of the player slots - everything is possible!
+- [**Player Count**](Status-Configuration#player-count): The number of players online and the maximum number of players allowed to join the server at one time on the right in the example. You can set a randomized range of maximum player counts in your configuration.
+- [**Player Slots**](Player-Slots): You can set your own format for the player slots, or just hide them completely. Custom colors, the player name in front of the player slots - everything is possible!
 
 If you hover the player count an additional message is displayed:
 
 ![](https://cloud.githubusercontent.com/assets/3035868/3997072/e79d8ea6-293b-11e4-9bda-916ea693df4b.png)
 
-- **Player Hover Message**: You can place additional information about your server there, for example changelogs or the player counts on specific servers. There is no limit for the lines, but make sure the client screen is big enough.
+- [**Player Hover Message**](Status-Configuration#player-hover-message): You can place additional information about your server there, for example changelogs or the player counts on specific servers. There is no limit for the lines, but make sure the client screen is big enough.
 
-- **Virtual Hosts**: Depending on the IP/Hostname the client used to ping your server you can display a different server status ping! You can use this for example to provide information about a specific part of your server. This can be also used together with BungeeCord forced hosts.
+- [**Virtual Hosts**](Virtual-Hosts): Depending on the IP/Hostname the client used to ping your server you can display a different server status ping! You can use this for example to provide information about a specific part of your server. This can be also used together with BungeeCord forced hosts.
 
 # Configuration
 The configuration is very easy to use. It has additional features that can help you to make your server unique in the server list:
