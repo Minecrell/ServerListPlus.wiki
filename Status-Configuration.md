@@ -50,7 +50,17 @@ As you can see in the screenshot, one downside of using the player list is that 
 For more information on the syntax, please refer to the [Configuration Usage page](Configuration#usage).
 
 # Player Count
-TODO
+You can also modify the maximum player count with the plugin. It allows to configure multiple randomly chosen maximum player counts, or even ranges are possible. They're also easy to configure:
+```yaml
+  Players:
+    Max:
+    - 1000
+    - 2000
+    - 3000
+    # Ranges are also possible
+    # A number from 1000 to 10000
+    - 1000..10000
+```
 
 # Outdated Version
 TODO
