@@ -2,7 +2,7 @@
 
 As of [ServerListPlus v3.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2), you can add multiple (randomly chosen) favicons to you server status. The plugin can load them from different sources, for example files, folders or URLs. Here is an example:
 
-![](https://cloud.githubusercontent.com/assets/3035868/3996093/1bc9900e-2931-11e4-9b5a-4d2c47aac75b.png)
+![](https://cloud.githubusercontent.com/assets/3035868/3996139/b563e444-2931-11e4-8096-3d1571814342.png)
 
 As you can see, Notch's head is displayed there. You can use the player's head as your favicon - refer to [Player Heads](#player-heads) for more information about this feature.
 
@@ -78,7 +78,7 @@ Here are some additional examples of the favicon configuration so you can unders
   > **Note:** This service is not provided by us and is **not open source**. We have no control about the returned images.  
 **Use it at your own risk.**
 
-  ![](https://cloud.githubusercontent.com/assets/3035868/3996106/3de010d2-2931-11e4-801c-9ff7a069a602.png)
+  ![](https://cloud.githubusercontent.com/assets/3035868/3996141/b9e11636-2931-11e4-9060-1aef52388dab.png)
 
   1. **Display the default perspective head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
     Add this to your `Default` configuration section:
