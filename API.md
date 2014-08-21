@@ -1,1 +1,52 @@
-TODO
+# Replacement API
+The plugin already provides a lot of placeholders by default, however you may feel like you want to add your own ones for your plugins. You can use the API to add custom placeholders.
+
+## Overview
+The Replacement API is divided in 2 parts: static replacers and dynamic replacers. The static replacers are applied _once_ when the configuration is reloaded. Dynamic replacers are called on each server status ping to provide the latest information - however when the configuration is reloaded the plugin will check if the message actually contains a replacer and only then it will be called.
+
+Because all replacements are registered when the configuration is reloaded it is important that you register your custom replacements before the plugin will be enabled. This might be fixed in a future version.
+
+### Usage
+
+#### Dependency
+Add the ServerListPlus JAR to your project, the best way is to choose the correct implementation from the latest release from the [Jenkins Server](http://ci.minecrell.net/job/ServerListPlus/) (look for builds marked with a star).
+
+### Registration
+Registration of custom replacers is done in the `ReplacementManager` class of ServerListPlus. There you find two methods `getStatic()` and `getDynamic()` which represent the set of all registered replacers.
+
+### Base classes
+For static replacers simply implement the `StaticReplacer` or `StaticPlaceholder` interface, register it and you're already done.
+
+For dynamic replacers you can implement the interfaces `DynamicReplacer` or `DynamicPlaceholder`, however there are also 2 base classes which should help in most cases.
+- `LiteralPlaceholder` - Extend this class if you want to create a literal placeholder, for example `%online%` or `%player%`.
+- `PatternPlaceholder` - The same as above, but using a regular expression instead. They are always slower then the literal placeholders.
+
+### Example
+As already mentioned you need to register your replacers before ServerListPlus is enabled. For that to work, the first thing you need to do is to either declare ServerListPlus as required dependency (`depend`, `depends` in `plugin.yml`) or as optional dependency (`softdepend`, `softdepends` in `plugin.yml`).
+
+To make sure the replacer is registered before ServerListPlus is enabled you can use the `onLoad()` method in the plugins. It works just like `onEnable()` but is called way earlier.
+
+For example you want to create a placeholder called `%money%` that is replaced with the player's amount of money on the server. You have a method `getMoney(String playerName)` that will return the amount of money a player has. Then you could implement it like this:
+
+```java
+@Override
+public void onLoad() {
+    ReplacementManager.getDynamic().add(new LiteralPlaceholder("%money%") {
+        @Override
+        public String replace(StatusResponse response, String s) {
+            PlayerIdentity identity = response.getRequest().getIdentity();
+            if (identity != null) {
+                return this.replace(s, getMoney(identity.getName()));
+
+            } else // Use the method below if player is unknown
+                return super.replace(response, s);
+        }
+
+        @Override
+        public String replace(ServerListPlusCore core, String s) {
+            // Unknown player, so let's just replace it with something unknown
+            return "???";
+        }
+    });
+}
+```
