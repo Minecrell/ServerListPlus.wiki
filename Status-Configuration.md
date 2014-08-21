@@ -63,4 +63,11 @@ You can also modify the maximum player count with the plugin. It allows to confi
 ```
 
 # Outdated Version
-TODO
+> Until [ServerListPlus v3.3](https://github.com/Minecrell/ServerListPlus/releases/tag/3.3) this is not compatible with the custom player slot format. Please update to the latest version to make both features compatible.
+
+If an outdated client pings your server then normally your currently running Minecraft version will be displayed. In current Bukkit/Spigot builds this will also expose the running server implementation. You can customize the version name, for example to use a message telling them to download the newer Minecraft version.
+```yaml
+  Version:
+    Name:
+    - '&aPlease download &lMinecraft 1.8&a!'
+```
