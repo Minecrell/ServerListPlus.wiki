@@ -1,7 +1,7 @@
 ## ServerListPlus Wiki
 - [Overview](Home)
 - [Features](Features)
-- Configuration
+- [Configuration](Configuration)
     - [Overview](Configuration)
     - [Status](Status-Configuration) <sup>TODO</sup>
     - [Placeholders](Placeholders)
