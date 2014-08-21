@@ -19,10 +19,35 @@ In each of the sections above you can customize your status features. We stay cl
 - [`Favicon`](Favicons) - use multiple server icons or display the player's head!
 
 # Descriptions
-TODO
+Editing the status descriptions is probably the easiest feature in the configuration and an example is already included by default. It is pretty self-explaining:
+```yaml
+  Description:
+  - |-
+    &a» A Minecraft Network.
+    &7[&a&lPvP&7], [&a&lMinigames&7], and much more!
+```
+For more information on the syntax, please refer to the [Configuration Usage page](Configuration#usage).
 
 # Player Hover Messages
-TODO
+The player hover message is displayed if you hover the player count in the server list of the client. It is implemented by using the container where player names currently playing on the server are normally displayed. Because of that, it might be possible that some server lists display that wrong. Here is an example:
+
+![](https://cloud.githubusercontent.com/assets/3035868/3997072/e79d8ea6-293b-11e4-9bda-916ea693df4b.png)
+
+As you can see in the screenshot, one downside of using the player list is that at the bottom the client will add a note like `... and 125 more ...`. There is no way to prevent such messages, you can only try to embed them a little bit like I tried in the example above.
+
+```yaml
+    Hover:
+    - |-
+      &aWelcome to &lA Minecraft Network&a!
+      
+        - &aHub: &e%online@hub%/250 players online
+        - &aMinigames: &e%online@games%/500 players online
+        - &aPvP: &e%online@pvp%/250 players online
+      
+      &aJoin now and play together with Dinnerbone ...
+```
+
+For more information on the syntax, please refer to the [Configuration Usage page](Configuration#usage).
 
 # Player Count
 TODO
