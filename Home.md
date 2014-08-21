@@ -4,7 +4,7 @@
 All features of the plugin are explained on the dedicated [Features page](Features), listed together with an explanation how to configure them. This page explains the installation of the plugin on your server.
 
 # Download
-You can download the plugin from the following official download sites:
+You can download the plugin from these official download sites:
 - [GitHub Releases](http://git.io/slp-releases) (recommended)
 - [SpigotMC](http://www.spigotmc.org/resources/serverlistplus.241/)
 - [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/)
@@ -27,5 +27,5 @@ You can download the plugin from the following official download sites:
 
 If `/slp` is used by another plugin you can also use `/serverlistplus` instead. The permission for all commands is `serverlistplus.admin`.
 
-# Source Code
+# Source
 The plugin is completely open source and released under the terms and conditions of the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0). You are free to redistribute and/or modify it to your likings, but please add a link to the [GitHub Page](http://git.io/slp) of the plugin and redistribute it under a compatible license.
