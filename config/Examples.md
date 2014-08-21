@@ -31,7 +31,7 @@ Default:
 Personalized:
   Description:
   - |-
-    &a» A Minecraft Network. &7|  &eHello, &lNotch!
+    &a» A Minecraft Network. &7|  &eHello, &l%player%!
     &7[&a&lPvP&7], [&a&lMinigames&7], and much more!
   Favicon:
     Heads:
