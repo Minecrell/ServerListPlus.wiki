@@ -1,4 +1,6 @@
 # Replacement API
+> Requires [ServerListPlus v3.3](https://github.com/Minecrell/ServerListPlus/releases/tag/3.3) or newer. The older versions of the API are not documented.
+
 The plugin already provides a lot of placeholders by default, however you may feel like you want to add your own ones for your plugins. You can use the API to add custom placeholders.
 
 ## Overview
