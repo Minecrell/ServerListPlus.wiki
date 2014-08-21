@@ -1,35 +1,36 @@
-[ServerListPlus](http://git.io/slp) is a plugin for Bukkit and BungeeCord servers that allows you to customize your complete server status ping! While has most of the features have already been added, the plugin aims to become an universal solution for everything possible for the server status ping! It is compatible with Bukkit/Spigot servers and BungeeCord servers with the same configuration and plugin file therefore switching between them is really easy!
+[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for Bukkit/Spigot and for BungeeCord servers.
 
-![](http://i.imgur.com/fZUIq2U.png)
-
+![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 # Features
-- Custom status descriptions (MotD)!
-- Messages when a player hovers the player amount in the server list!
-- Change the displayed version when an outdated or newer client pings your server!
-- Change the displayed maximal player count in the status ping!
-- Load favicons from URLs or display a random icon from the configuration!
-- Multiple randomly chosen descriptions, favicons, maximal player counts, ...!
-- Personalize your status ping by adding the player's name!
-- Use the heads of your players as favicon!
+[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It allows you to customize:
+- [**Descriptions**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) (MotD)!
+- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or for example - use the player's head!
+- [**Maximum player count!**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
+- [**Custom player slot format!**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
+- [**Player Hover Message**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-hover-message): Display a message when a player hovers the player count in the server list!
+- [**Virtual/Forced Hosts**](https://github.com/Minecrell/ServerListPlus/wiki/Virtual-Hosts): Customize your server status ping depending on the IP used to ping your server!
+- Add multiple entries to choose a random one from your list!
+- Personalize your status ping by adding the player's name to your messages!
 - Use symbols or special characters directly by in your configuration without any escaping!
-- Supports both CraftBukkit/Spigot and BungeeCord!
+
+Please refer to the [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) for even more available features.
 
 # Installation
-1.  Download the plugin and copy the plugin JAR to your CraftBukkit/Spigot or BungeeCord server.
-2.  CraftBukkit/Spigot only: Download [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/) if you haven't installed it on your server already.
+1.  Make sure you are either running an Bukkit/Spigot or BungeeCord servers. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
+2.  Download the plugin from one of [the locations listed above](#download) and copy it in your plugin folder.
 3.  Restart your server to load the plugin.
-4.  Go into the plugin folder, open the configuration file `ServerListPlus.yml` and change the status configuration to your likings. You can find more information about the configuration on the [GitHub Wiki](http://git.io/slp-wiki).
-5.  Enable the plugin by typing `/serverlistplus enable` on your console. Now ServerListPlus will modify your status ping with your configured values.
+4.  The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](Configuration) for more information.
+5.  After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
 
 ## Development Builds
 > Development builds of this project can be acquired at the provided continuous integration server. 
   These builds have not been approved by the BukkitDev staff. Use them at your own risk.
 
-You can download unsupported development builds on the [Jenkins server](http://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
+You can download unsupported development builds on the [Jenkins Server](http://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
 
 # Configuration
-All configuration of the plugin is done inside the `ServerListPlus.yml` file. There will be also a `Profiles.json` file in your plugin folder, but that's only used by the plugin, you do not need to edit something there. Most parts of the configuration are explained inside the configuration, but if you need some more help you can take a look at our [GitHub Wiki](http://git.io/slp-wiki) where it is explained more detailed.
+The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 
 # Commands & Permissions
 - `/slp` - Display an information page about the plugin and list all available commands.
@@ -37,12 +38,12 @@ All configuration of the plugin is done inside the `ServerListPlus.yml` file. Th
 - `/slp save` - Save the plugin configuration.
 - `/slp enable` - Enable the plugin and start modifying the status ping.
 - `/slp disable` - Disable the plugin and stop modifying the status ping.
-- `/slp clean <favicons/players>` - Delete all entries from the specified cache.
+- `/slp clean <favicons/players/requests>` - Delete all entries from the specified cache.
 
-If `/slp` doesn't work you can also use `/serverlistplus` instead. The permission for all commands is `serverlistplus.admin`.
+If `/slp` is used by another plugin you can also use `/serverlistplus` instead. The permission for all commands is `serverlistplus.admin`.
 
 # Statistics
-The plugin is collecting some information about your server only for **statistical purposes**. It uses the [MCStats / Plugin Metrics](http://mcstats.org/learn-more/) system to provide the collected information for everyone at the [ServerListPlus page on MCStats](http://mcstats.org/plugin/ServerListPlus). It is **not** possible to track a special server from the collected data. This is enabled by default so if you do *not* want the plugin to collect information about your server, you can disable it in the plugin configuration section by setting `Stats` to `false`.
+The plugin is collecting some information about your server only for **statistical purposes**. It uses the [MCStats / Plugin Metrics](http://mcstats.org/learn-more/) system to provide the collected information for everyone at the [ServerListPlus page on MCStats](http://mcstats.org/plugin/ServerListPlus). It is **not** possible to track a specific server from the collected data. This is enabled by default so if you do *not* want the plugin to collect information about your server, you can disable it in the plugin configuration section by setting `Stats` to `false`.
 
 These are the statistical information collected from your server:
 
