@@ -1,3 +1,5 @@
+> **Note:** The configuration for this complete example is available on the [Examples Page](Examples).
+
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 That's a full example of the server status ping configuration. It contains most of the provided features of the plugin. The plugin allows you to customize the following parts of the server status ping:
