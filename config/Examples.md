@@ -5,21 +5,24 @@ Here is the configuration for the full example on the [Features page](Features):
 
 # Configuration
 ```yaml
+--- !Status
 Default:
   Description:
   - |-
     &a» A Minecraft Network.
     &7[&a&lPvP&7], [&a&lMinigames&7], and much more!
   Players:
+    Max:
+    - 1000
     Slots:
     - '&7» &7&l%online%&7/&7&l%max%'
     Hover:
     - |-
       &aWelcome to &lA Minecraft Network&a!
       
-        - &aHub: &e124/250 players online
-        - &aMinigames: &e369/500 players online
-        - &aPvP: &e103/250 players online
+        - &aHub: &e%online@hub%/250 players online
+        - &aMinigames: &e%online@games%/500 players online
+        - &aPvP: &e%online@pvp%/250 players online
       
       &aJoin now and play together with Dinnerbone ...
   Favicon:
