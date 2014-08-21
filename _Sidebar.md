@@ -3,7 +3,7 @@
 - [Features](Features)
 - [Configuration](Configuration) <sup>TODO</sup>
     - [Overview](Configuration) <sup>TODO</sup>
-    - [Placeholders](Placeholders) <sup>TODO</sup>
+    - [Placeholders](Placeholders)
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples)
