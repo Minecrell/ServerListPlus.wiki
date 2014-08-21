@@ -16,6 +16,8 @@ If you hover the player count an additional message is displayed:
 
 - **Player Hover Message**: You can place additional information about your server there, for example changelogs or the player counts on specific servers. There is no limit for the lines, but make sure the client screen is big enough.
 
+- **Virtual Hosts**: Depending on the IP/Hostname the client used to ping your server you can display a different server status ping! You can use this for example to provide information about a specific part of your server. This can be also used together with BungeeCord forced hosts.
+
 # Configuration
 The configuration is very easy to use. It has additional features that can help you to make your server unique in the server list:
 - Personalize your server status ping by adding the player's name!
