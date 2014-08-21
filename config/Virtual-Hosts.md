@@ -1,3 +1,5 @@
+> **Contents:** [Introduction](#top) | [Configuration](#configuration) | [BungeeCord](#bungeecord)
+
 As of [ServerListPlus v3.3](https://github.com/Minecrell/ServerListPlus/releases/tag/3.3) you can now add virtual hosts to your configuration.
 
 > **Virtual Hosts?**  
