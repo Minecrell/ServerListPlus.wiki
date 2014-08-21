@@ -46,7 +46,7 @@ To add the player count and maximum player count to your custom slot format you 
 - **Hide your player slots!** There are two different ways how you can do it:
   - _Safer but less customizable._ This one doesn't have the [problems](#problems) mentioned above. You should consider using it instead of the more customizable one. However, if you also want to use the player hover message you should use the other way instead as this is not possible using this one.
   
-    ![](http://i.imgur.com/yVSsh2q.png)
+    ![](https://cloud.githubusercontent.com/assets/3035868/3996274/df4ea102-2933-11e4-882a-b0c736df3ed5.png)
 
     Just set `Hidden` to `yes` or `true` in your `Players` configuration section and you're already done:
 
@@ -57,7 +57,7 @@ To add the player count and maximum player count to your custom slot format you 
 
   - _More customizable._ This one is just an empty custom player slot format as described above.
 
-    ![](http://i.imgur.com/4Mr4X0p.png)
+    ![](https://cloud.githubusercontent.com/assets/3035868/3996279/f102f95c-2933-11e4-85b7-371491f8e6d8.png)
 
     ```yaml
       Players:
