@@ -49,7 +49,7 @@ As you can see in the screenshot, one downside of using the player list is that 
         - &aMinigames: &e%online@games%/500 players online
         - &aPvP: &e%online@pvp%/250 players online
       
-      &aJoin now and play together with Dinnerbone ...
+      &aJoin now and play together with %random_player% ...
 ```
 
 For more information on the syntax, please refer to the [Configuration Usage page](Configuration#usage).
