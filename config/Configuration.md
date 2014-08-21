@@ -2,6 +2,8 @@
 
 The server status configuration is very easy to use once you understand how it works. It was designed to allow the maximum possible customization, with a lot of features but still and easy and understandable syntax.
 
+The configuration file is located in the plugin folder: `ServerListPlus.yml`.
+
 # Structure
 The configuration is divided into 3 different configuration parts, you can probably find them yourself:
 - `--- !Status` - The server status configuration, customize all features here.
