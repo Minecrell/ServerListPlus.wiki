@@ -7,4 +7,5 @@
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
     - [Examples](Examples) <sup>TODO</sup>
+- [API](API) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
