@@ -1,7 +1,9 @@
+> **Contents:** [Introduction](#top) | [Syntax](#syntax) | [Structure](#structure)
+
 The server status configuration is very easy to use once you understand how it works. It was designed to allow the maximum possible customization, with a lot of features but still and easy and understandable syntax.
 
 # Syntax
-> If you are already experienced in using YAML configurations you can skip this part and jump to [Introduction](#introduction) instead.
+> If you are already experienced in using YAML configurations you can skip this part and jump to [Structure](#structure) instead.
 
 Like most configurations in the field of Bukkit and BungeeCord the plugin provides a [YAML configuration](http://en.wikipedia.org/wiki/YAML). To make some of the features available on an easy way the syntax is used a bit different than in other plugins. Here is a list of things you need to know:
 - Comment lines start with `#`, they are as a small help in the configuration, however the explanations on the Wiki are more detailed and provide examples.
@@ -22,7 +24,7 @@ Like most configurations in the field of Bukkit and BungeeCord the plugin provid
     I'm fine, thanks!
   ```
 
-# Introduction
+# Struct
 The configuration is divided into 3 different configuration parts, you can probably find them yourself:
 - `--- !Status` - The server status configuration, customize all features here.
 - `--- !Plugin` - General settings for the plugin. This includes options for favicons and the player tracking. They are explained in the comment above the section.
