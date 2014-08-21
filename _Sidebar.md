@@ -5,5 +5,5 @@
     - [Overview](Configuration) <sup>TODO</sup>
     - [Player Slots](Player-Slots)
     - [Favicons](Favicons)
-    - [Examples](Examples) <sup>TODO</sup>
+    - [Examples](Features) <sup>TODO</sup>
 - [Plugin Statistics](Plugin-Statistics)
