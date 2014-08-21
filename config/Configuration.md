@@ -24,6 +24,8 @@ Like most configurations in the field of Bukkit and BungeeCord the plugin provid
     I'm fine, thanks!
   ```
 
+- You can use special characters directly in your configuration, however make sure to save it using the UTF-8 charset.
+
 # Structure
 The configuration is divided into 3 different configuration parts, you can probably find them yourself:
 - `--- !Status` - The server status configuration, customize all features here.
