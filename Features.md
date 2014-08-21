@@ -14,7 +14,7 @@ If you hover the player count an additional message is displayed:
 
 ![](https://cloud.githubusercontent.com/assets/3035868/3997072/e79d8ea6-293b-11e4-9bda-916ea693df4b.png)
 
-- **Player Count Hover Message*: You can place additional information about your server there, for example changelogs or the player counts on specific servers. There is no limit for the lines, but make sure the client screen is big enough.
+- **Player Hover Message**: You can place additional information about your server there, for example changelogs or the player counts on specific servers. There is no limit for the lines, but make sure the client screen is big enough.
 
 # Configuration
 The configuration is very easy to use. It has additional features that can help you to make your server unique in the server list:
