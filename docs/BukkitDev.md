@@ -3,7 +3,8 @@
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 # Features
-[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It allows you to customize:
+[ServerListPlus](http://git.io/slp) has a lot of features helping you to make your server list entry for your players even more exciting! It allows you to customize:
+
 - [**Descriptions**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) (MotD)!
 - [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or for example - use the player's head!
 - [**Maximum player count!**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
@@ -17,10 +18,10 @@
 Please refer to the [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) for even more available features.
 
 # Installation
-1.  Make sure you are either running an Bukkit/Spigot or BungeeCord servers. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
-2.  Download the plugin from one of [the locations listed above](#download) and copy it in your plugin folder.
+1.  Make sure you are either running an Bukkit/Spigot or BungeeCord servers. Other server implementations are currently not supported.
+2.  Download the plugin and copy it in your plugin folder.
 3.  Restart your server to load the plugin.
-4.  The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](Configuration) for more information.
+4.  The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 5.  After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
 
 ## Development Builds
