@@ -3,7 +3,8 @@
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 # Features
-[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It allows you to customize:
+[ServerListPlus](http://git.io/slp) has a lot of features helping you to make your server list entry for your players even more exciting! It allows you to customize:
+
 - [**Descriptions**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) (MotD)!
 - [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or for example - use the player's head!
 - [**Maximum player count!**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
