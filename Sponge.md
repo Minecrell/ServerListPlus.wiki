@@ -28,7 +28,7 @@ The plugin is still using the original **YAML configuration** simply because I d
 
  1. Download the plugin and copy it to the mods folder.
  2. Restart the server.
- 3. The configuration is located in the `config` folder and is called `ServerListPlus.yml`. [The wiki page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) is explaining the configuration quite well.
+ 3. The configuration is located in the `config` folder and is called `ServerListPlus.yml`. [The wiki page](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration) explains the main part of the configuration quite well.
  4. By default the plugin will do nothing until it is enabled using `/slp enable`. This is because I don't want it to touch anything until it is fully configured.
 
 ## Commands & Permissions
