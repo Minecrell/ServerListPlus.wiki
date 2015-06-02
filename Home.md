@@ -1,4 +1,4 @@
-[ServerListPlus](http://git.io/slp) is the most customizable server status ping plugin for Minecraft. It provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for Bukkit/Spigot and for BungeeCord servers.
+[ServerListPlus](http://git.io/slp) provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for Bukkit/Spigot and for BungeeCord servers.
 
 # Features
 All features of the plugin are explained on the dedicated [Features page](Features), listed together with an explanation how to configure them. This page explains the installation of the plugin on your server.
