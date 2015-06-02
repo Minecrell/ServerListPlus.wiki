@@ -17,7 +17,7 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 ### Implementation state
-[ServerListPlus](https://git.io/slp) supports all features on Bukkit/Spigot and BungeeCord currently and has experimental support for CanaryMod and Sponge. The Sponge implementation supports everything except these features currently:
+[ServerListPlus](https://git.io/slp) supports all features on Bukkit/Spigot and BungeeCord currently and has experimental support for Canary and Sponge. The Sponge implementation supports everything except these features currently:
 
 - [Custom player slot format](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
 - [Custom outdated version string](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#outdated-version)
