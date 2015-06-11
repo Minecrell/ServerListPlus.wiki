@@ -21,7 +21,7 @@ Like most configurations in the field of Bukkit and BungeeCord the plugin provid
            I'm fine, thanks!
   ```
 
-  In this case, basicly `|` means _multiple lines_ and `-` means _no new line at the end_. When this is used together with list as commonly in the configuration it looks like this:
+  In this case, basicly `|` means _multiple lines_ and `-` means _no new line at the end_. Including a `2` in the middle will allow for the use of colons. Example: `|2-`. When this is used together with list as commonly in the configuration it looks like this:
 
   ```yaml
   Messages:
