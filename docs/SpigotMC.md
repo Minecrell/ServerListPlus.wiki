@@ -3,7 +3,12 @@
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
 ## Important!
-**The LATEST DEVELOPMENT BUILD of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: http://ci.shadowvolt.com/job/ProtocolLib/
+**The LATEST DEVELOPMENT BUILD of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: http://ci.shadowvolt.com/job/ProtocolLib/  
+
+**Note:** If you're using ServerListPlus on Spigot and you're not using 1.8.3 or newer you need to use special versions of ServerListPlus:
+
+- Spigot 1.8: [ServerListPlus v3.4-1.8](http://ci.minecrell.net/job/ServerListPlus/lastSuccessfulBuild/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.8.jar)
+- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4-1.7.X](http://ci.minecrell.net/job/ServerListPlus/lastSuccessfulBuild/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.7.X.jar)
 
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
