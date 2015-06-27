@@ -25,6 +25,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 The plugin is still using the original **YAML configuration** simply because I don't have enough time to think about a new config right now and I would need to update the whole wiki. The core of the plugin (shared on all platforms) was never designed to allow a different config format so I would need to rewrite quite a lot. I _may_ do this at a later point when I have more time available.
 
 ## Installation
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) (experimental).
 
  1. Download the plugin and copy it to the mods folder.
  2. Restart the server.
