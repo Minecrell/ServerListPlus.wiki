@@ -12,3 +12,24 @@ The plugin supports these placeholders:
 There are also placeholders that take an argument when they're used:
 
 - `%online@server%`, `%online@world%` - The count of online players currently on a specific server or world. The first is for BungeeCord, the second one for Bukkit/Spigot. Replace `server` or `world` with the name.
+
+## Random player list
+You can add a list of random player names in a customizable format using this placeholder. The general synax is: `%random_players(@server)(,limit)(|separator)%`. This is probably quite confusing first, so let's explain this in detail:
+
+- The parameters in the brackets are all optional.
+- The server specifies the server or world the player names are taken from.
+- The limit specifies how many players should be displayed at maximum.
+- The separator is inserted between every of the player names.
+
+### Examples
+- A green player list, with max. 5 players each on his own line:
+
+  ```
+  &a%random_players,5|
+  &a%
+  ```
+- A green player list with max. 3 players from the world `world`, on one line (separated with `,`):
+
+  ```
+  &a%random_players@world,3|, %
+  ```
