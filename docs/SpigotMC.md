@@ -2,6 +2,9 @@
 
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
+## Important!
+**The LATEST DEVELOPMENT BUILD of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: http://ci.shadowvolt.com/job/ProtocolLib/
+
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
@@ -18,6 +21,8 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 
 # Installation
 [ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) (experimental).
+
+**The LATEST DEVELOPMENT BUILD of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: http://ci.shadowvolt.com/job/ProtocolLib/
 
 1.  Download the plugin and copy it in your plugins folder.
 2.  Restart your server to load the plugin.
