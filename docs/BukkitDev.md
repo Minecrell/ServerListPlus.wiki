@@ -4,8 +4,8 @@
 
 **Note:** If you're using ServerListPlus on Spigot and you're not using 1.8.3 or newer you need to use special versions of ServerListPlus:
 
-- Spigot 1.8: [ServerListPlus v3.4-1.8](http://ci.minecrell.net/job/ServerListPlus/288/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.8.jar)
-- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4-1.7.X](http://ci.minecrell.net/job/ServerListPlus/288/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.7.X.jar)
+- Spigot 1.8: [ServerListPlus v3.4-1.8](https://ci.minecrell.net/job/ServerListPlus/288/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.8.jar)
+- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4-1.7.X](https://ci.minecrell.net/job/ServerListPlus/288/artifact/Bukkit/build/libs/ServerListPlusBukkit-3.4-1.7.X.jar)
 
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
@@ -35,7 +35,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 > Development builds of this project can be acquired at the provided continuous integration server. 
   These builds have not been approved by the BukkitDev staff. Use them at your own risk.
 
-You can download unsupported development builds on the [Jenkins Server](http://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
+You can download unsupported development builds on the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
 
 # Configuration
 The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
