@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/tOk5xZ2.png)
 
+**Note**: [StatusProtocol](https://github.com/Minecrell/statusprotocol/releases) is required for the full set of features.
+
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
@@ -16,18 +18,11 @@
 
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
-### Implementation state
-[ServerListPlus](https://git.io/slp) supports all features on Bukkit/Spigot and BungeeCord currently and has experimental support for Canary and Sponge. The configuration is identical on all implementations. The Sponge implementation supports everything except these features currently:
-
-- [Custom player slot format](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
-- [Custom outdated version string](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#outdated-version)
-
-The plugin is still using the original **YAML configuration** simply because I don't have enough time to think about a new config right now and I would need to update the whole wiki. The core of the plugin (shared on all platforms) was never designed to allow a different config format so I would need to rewrite quite a lot. I _may_ do this at a later point when I have more time available.
-
 ## Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) (experimental).
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell).
 
  1. Download the plugin and copy it to the mods folder.
+ 2. For [Custom Player Slots](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots) support you need to install [StatusProtocol](https://github.com/Minecrell/statusprotocol) from [GitHub Releases](https://github.com/Minecrell/statusprotocol/releases).
  2. Restart the server.
  3. The configuration is located in the `config/serverlistplus` folder and is called `ServerListPlus.yml`. [The wiki page](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration) explains the main part of the configuration quite well.
  4. By default the plugin will do nothing until it is enabled using `/slp enable`. This is because I don't want it to touch anything until it is fully configured.
@@ -43,7 +38,6 @@ The plugin is still using the original **YAML configuration** simply because I d
 The permission for all commands is `serverlistplus.admin`.
 
 ## Download
-[Development builds are available on my Jenkins Server.](http://ci.minecrell.net/job/ServerListPlus/) Make sure to download the Sponge build, the universal JAR **does not** support Sponge currently.
+[Development builds are available on my Jenkins Server.](http://ci.minecrell.net/job/ServerListPlus/)
 
 The source is available licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0) on [GitHub](https://git.io/slp).
-
