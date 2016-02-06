@@ -22,7 +22,7 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 # Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) (experimental).
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell).
 
 **The LATEST DEVELOPMENT BUILD of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: http://ci.shadowvolt.com/job/ProtocolLib/
 
