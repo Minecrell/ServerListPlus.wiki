@@ -7,7 +7,8 @@ All features of the plugin are explained on the dedicated [Features page](Featur
 You can download the plugin from these official download sites:
 - [GitHub Releases](http://git.io/slp-releases) (recommended)
 - [SpigotMC](http://www.spigotmc.org/resources/serverlistplus.241/)
-- [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/) (outdated!)
+- [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/) (Possibly outdated)
+- [Sponge](https://forums.spongepowered.org/t/7520?u=minecrell)
 - [Development Builds](http://ci.minecrell.net/job/ServerListPlus/) (unstable, not recommended)
 
 # Installation
