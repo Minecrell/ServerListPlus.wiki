@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/tOk5xZ2.png)
 
-**Note**: [StatusProtocol](https://github.com/Minecrell/statusprotocol/releases) is required for the full set of features.
+**Note**: You need to install the [StatusProtocol](https://github.com/Minecrell/statusprotocol/releases) plugin for the full set of features.
 
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
@@ -38,6 +38,10 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 The permission for all commands is `serverlistplus.admin`.
 
 ## Download
-[Development builds are available on my Jenkins Server.](http://ci.minecrell.net/job/ServerListPlus/)
+Download [ServerListPlus v3.4.1](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.1/ServerListPlus-3.4.1-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
 
+### Development Builds
+You can download unsupported development builds from the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
+
+### Source
 The source is available licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0) on [GitHub](https://git.io/slp).
