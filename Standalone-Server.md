@@ -1,0 +1,35 @@
+[ServerListPlusServer](TODO) is a standalone server implementation of [ServerListPlus](https://git.io/slp). It can be run independently from any server implementation.
+
+### Use cases
+ServerListPlusServer runs independently from any server implementation as its own server, and can be launched just like a Minecraft server by running the JAR file. Because of that, it can be used as a lightweight and fast server that only provides the status ping for the server list.
+
+- You can use it while your server is in construction and you don't want anyone to join to kindly remind them to stay patient.
+- You can use it as a placeholder for your real server while your server in under maintenance.
+
+### Features
+ServerListPlusServer has the same [features as the other implementations](Features).
+
+### Installation
+1.  Download the server-JAR and copy it to a folder.
+2.  Start the JAR from the command line, e.g. `java -jar server.jar`
+3.  The configuration file is located in the the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
+4.  Choose a port for the server in the configuration file inside the `!Server` section.
+5.  After you have customized the configuration to your likings you can reload the configuration with the `reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
+
+## Configuration
+The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
+
+There are also a few specific options for the Server implementation only, inside the `!Server` configuration section:
+
+- `Address`: The address to bind the server to. Can be used to specify the port of the server.
+  - **Example:** `:25565` will bind the server to port 25565
+- `Login` -> `Message`: The message displayed when the players are kicked from the server. You can use multiple messages or color codes here.
+  - **Example:**
+
+    ```yaml
+    Login:
+      Message:
+      - |-
+        &aWelcome %player%! We're currently doing maintenance on our server.
+        &ePlease try again later! :)
+    ```
