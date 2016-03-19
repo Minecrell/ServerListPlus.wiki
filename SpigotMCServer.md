@@ -29,7 +29,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 2.  Start the JAR from the command line, e.g. `java -jar server.jar`
 3.  The configuration file is located in the the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 4.  Choose a port for the server in the configuration file inside the `!Server` section.
-4.  After you have customized the configuration to your likings you can reload the configuration with `/serverlistplus reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
+5.  After you have customized the configuration to your likings you can reload the configuration with the `reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
 
 ## Development Builds
 You can download unsupported development builds on the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk. **Make sure to download the `-Server.jar`.**
@@ -37,7 +37,7 @@ You can download unsupported development builds on the [Jenkins Server](https://
 # Configuration
 The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 
-For specific options for the Server itself, refer to the [ServerListPlusServer Wiki article](TODO).
+For specific options for the Server itself, refer to the [ServerListPlusServer Wiki article](https://github.com/Minecrell/ServerListPlus/wiki/Standalone-Server).
 
 # Commands
 - `slp` - Display an information page about the plugin and list all available commands.
