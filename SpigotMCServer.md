@@ -37,7 +37,7 @@ You can download unsupported development builds on the [Jenkins Server](https://
 # Configuration
 The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 
-For specific options for the Server itself, refer to the [ServerListPlusServer Wiki article](https://github.com/Minecrell/ServerListPlus/wiki/Standalone-Server).
+For specific options for the Server itself, refer to the [ServerListPlusServer Wiki article](https://github.com/Minecrell/ServerListPlus/wiki/Standalone-Server#Configuration).
 
 # Commands
 - `slp` - Display an information page about the plugin and list all available commands.
