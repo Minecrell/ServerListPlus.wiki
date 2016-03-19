@@ -16,6 +16,15 @@ ServerListPlusServer has the same [features as the other implementations](Featur
 4.  Choose a port for the server in the configuration file inside the `!Server` section.
 5.  After you have customized the configuration to your likings you can reload the configuration with the `reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
 
+### Commands
+- `slp` - Display an information page about the plugin and list all available commands.
+- `reload` or `/slp rl` - Reload the plugin configuration.
+- `save` - Save the plugin configuration.
+- `enable` - Enable the plugin and start modifying the status ping.
+- `disable` - Disable the plugin and stop modifying the status ping.
+- `clean <favicons/players/requests>` - Delete all entries from the specified cache.
+- `stop` - Stop the server
+
 ## Configuration
 The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
 
