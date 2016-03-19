@@ -4,8 +4,8 @@
 
 **Note:** If you're using ServerListPlus on Spigot and you're not using 1.8.3 or newer you need to use special versions of ServerListPlus:
 
-- Spigot 1.8: [ServerListPlus v3.4.1-1.8](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.1/ServerListPlus-3.4.1-Bukkit-1.8.jar)
-- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4.1-1.7.X](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.1/ServerListPlus-3.4.1-Bukkit-1.7.X.jar)
+- Spigot 1.8: [ServerListPlus v3.4.3-1.8](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.3/ServerListPlus-3.4.3-Bukkit-1.8.jar)
+- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4.3-1.7.X](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.3/ServerListPlus-3.4.3-Bukkit-1.7.X.jar)
 
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
