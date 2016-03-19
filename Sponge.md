@@ -19,7 +19,7 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 ## Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp) and [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell).
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit/Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [CanaryMod](https://git.io/slp), [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
 
  1. Download the plugin and copy it to the mods folder.
  2. For [Custom Player Slots](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots) support you need to install [StatusProtocol](https://github.com/Minecrell/statusprotocol) from [GitHub Releases](https://github.com/Minecrell/statusprotocol/releases).
@@ -38,7 +38,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 The permission for all commands is `serverlistplus.admin`.
 
 ## Download
-Download [ServerListPlus v3.4.1](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.1/ServerListPlus-3.4.1-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
+Download [ServerListPlus v3.4.3](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.3/ServerListPlus-3.4.3-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
 
 ### Development Builds
 You can download unsupported development builds from the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
