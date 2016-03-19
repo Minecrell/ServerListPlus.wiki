@@ -9,5 +9,6 @@
     - [Favicons](Favicons)
     - [Virtual Hosts](Virtual-Hosts)
     - [Examples](Examples)
+- [Standalone Server](Standalone-Server)
 - [Developer API](API)
 - [Plugin Statistics](Plugin-Statistics)
