@@ -19,7 +19,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 # Installation
 [ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](TODO), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](TODO), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
 
-**The latest release of ProtocolLib is required for most features to work on Bukkit/Spigot servers.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
+**The latest release of ProtocolLib is required for most features to work on Bukkit/Spigot/Paper servers.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
 
 1.  Download the plugin and copy it in your plugins folder.
 2.  Restart your server to load the plugin.
