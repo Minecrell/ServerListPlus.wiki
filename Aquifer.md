@@ -6,7 +6,7 @@
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
 - [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions)
-- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, oruse the player's head for example
+- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or use the player's head for example
 - [**Maximum player count**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
 - [**Custom player slot format**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
 - [**Player Hover Message**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-hover-messages): Displayed when a player hovers the player count in the server list
@@ -17,7 +17,7 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 # Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](TODO), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](TODO), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](https://aquifermc.org/resources/serverlistplus.9/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](https://aquifermc.org/resources/serverlistplus.9/), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
 
 **The latest release of ProtocolLib is required for most features to work on Bukkit/Spigot/Paper servers.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
 
