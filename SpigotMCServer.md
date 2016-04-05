@@ -12,7 +12,7 @@ ServerListPlusServer runs independently from any server implementation as its ow
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
 - [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions)
-- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, oruse the player's head for example
+- [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or use the player's head for example
 - [**Maximum player count**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
 - [**Custom player slot format**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
 - [**Player Hover Message**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-hover-messages): Displayed when a player hovers the player count in the server list
