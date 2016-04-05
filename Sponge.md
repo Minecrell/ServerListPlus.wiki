@@ -19,7 +19,7 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 ## Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](https://aquifermc.org/resources/serverlistplus.9/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](https://aquifermc.org/resources/serverlistplus.9/), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
+[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](https://aquifermc.org/resources/serverlistplus.10/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](https://aquifermc.org/resources/serverlistplus.10/), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
 
  1. Download the plugin and copy it to the mods folder.
  2. For [Custom Player Slots](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots) support you need to install [StatusProtocol](https://github.com/Minecrell/statusprotocol) from [GitHub Releases](https://github.com/Minecrell/statusprotocol/releases).
