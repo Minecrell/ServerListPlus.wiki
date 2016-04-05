@@ -1,2 +1,1 @@
-**[ServerListPlus](http://git.io/slp) - An extremely customizable server status ping plugin for Minecraft**  
-**Download:** [GitHub Releases](http://git.io/slp-releases) (recommended) | [SpigotMC](http://www.spigotmc.org/resources/serverlistplus.241/) | [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/) (possibly outdated) | [Sponge](https://forums.spongepowered.org/t/7520?u=minecrell) | [Development Builds](https://ci.minecrell.net/job/ServerListPlus/)
+**[ServerListPlus](http://git.io/slp) - An extremely customizable server status ping plugin for Minecraft** 
