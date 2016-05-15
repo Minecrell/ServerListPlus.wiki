@@ -54,7 +54,7 @@ Do you want to use the head of the player as favicon? That's easy! You can do th
 ## Additional Examples
 Here are some additional examples of the favicon configuration so you can understand it better:
 
-- Use 2 randomly chosen favicons from `favicon1.png` and `favicon2.png` in the plugin folder.
+### Use 2 randomly chosen favicons from `favicon1.png` and `favicon2.png` in the plugin folder.
 
   ```yaml
     Favicon:
@@ -64,7 +64,7 @@ Here are some additional examples of the favicon configuration so you can unders
       - favicon2.png
   ```
 
-- Load all favicon files from the `icons` folder of the plugin.
+### Load all favicon files from the `icons` folder of the plugin.
 
   ```yaml
     Favicon:
@@ -73,14 +73,44 @@ Here are some additional examples of the favicon configuration so you can unders
       - icons
   ```
 
-- Display a perspective head of the player using [Cravatar.eu](http://cravatar.eu/).
+### Display a perspective head of the player using [Visage](https://visage.surgeplay.com/).
   
-  > **Note:** This service is not provided by us and is **not open source**. We have no control about the returned images.  
+  > **Note:** This service is not provided by us, but it is [open source](https://github.com/unascribed/Visage). We have no control over the returned images.  
+**Use it at your own risk.**
+
+  ![](https://i.imgur.com/FI320jl.png)
+
+  1. **Display the default perspective head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
+    Add this to your `Default` configuration section:
+
+    ```yaml
+      Favicon:
+        URLs:
+        # Visage uses X-Steve to indicate the default skin
+        - https://visage.surgeplay.com/head/64/X-Steve
+    ```
+
+  2. **Display the player's perspective head as favicon!**  
+    Add this to your `Personalized` configuration section:
+
+    ```yaml
+      Favicon:
+        URLs:
+        - https://visage.surgeplay.com/head/64/%_uuid_%
+    ```
+
+  > **Note:** You *must* use https, and not http. The helm will always be included in the response. At this time, there is no way to disable it. You can also display a bust of the player, by using */bust/64/* instead of */head/64/*, like below:
+
+![](https://i.imgur.com/Kk7tq6R.png)
+
+### Display an isometric head of the player using [Cravatar.eu](http://cravatar.eu/).
+  
+  > **Note:** This service is not provided by us and is **not open source**. We have no control over the returned images.  
 **Use it at your own risk.**
 
   ![](https://cloud.githubusercontent.com/assets/3035868/3996141/b9e11636-2931-11e4-9060-1aef52388dab.png)
 
-  1. **Display the default perspective head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
+  1. **Display the default isometric head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
     Add this to your `Default` configuration section:
 
     ```yaml
@@ -90,7 +120,7 @@ Here are some additional examples of the favicon configuration so you can unders
         - http://cravatar.eu/head/char/64.png
     ```
 
-  2. **Display the player's perspective head as favicon!**  
+  2. **Display the player's isometric head as favicon!**  
     Add this to your `Personalized` configuration section:
 
     ```yaml
