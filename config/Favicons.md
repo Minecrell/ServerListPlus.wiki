@@ -99,6 +99,14 @@ Here are some additional examples of the favicon configuration so you can unders
         - https://visage.surgeplay.com/head/64/%_uuid_%
     ```
 
-> **Note:** You *must* use https, and not http. The helm will always be included in the response. At this time, there is no way to disable it. You can also display a bust of the player, by using */bust/64/* instead of */head/64/*, like below:
+> **Note:** You *must* use https, and not http. The helm will always be included in the response. At this time, there is no way to disable it.
+
+You can also display a bust of the player, by using `/bust/64/` instead of `/head/64/`, like below:
 
 ![](https://i.imgur.com/Kk7tq6R.png)
+
+```yaml
+  Favicon:
+    URLs:
+    - https://visage.surgeplay.com/bust/64/%_uuid_%
+```
