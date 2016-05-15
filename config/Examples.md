@@ -36,4 +36,12 @@ Personalized:
   Favicon:
     Heads:
     - '%player%'
+Banned:
+  Description:
+  - |-
+    &aA Minecraft Network. &7|  &eHello, &l%player%!
+    Seems your banned! Goodbye
+  - |-
+    &aA Minecraft Network. &7|  &eHello, &l%player%!
+    Nope. Just nope
 ```
