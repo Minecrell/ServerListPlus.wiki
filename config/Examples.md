@@ -40,7 +40,7 @@ Banned:
   Description:
   - |-
     &aA Minecraft Network. &7|  &eHello, &l%player%!
-    Seems your banned! Goodbye
+    Seems you're banned! Goodbye
   - |-
     &aA Minecraft Network. &7|  &eHello, &l%player%!
     Nope. Just nope
