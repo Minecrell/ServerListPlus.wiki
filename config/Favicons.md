@@ -102,31 +102,3 @@ Here are some additional examples of the favicon configuration so you can unders
   > **Note:** You *must* use https, and not http. The helm will always be included in the response. At this time, there is no way to disable it. You can also display a bust of the player, by using */bust/64/* instead of */head/64/*, like below:
 
 ![](https://i.imgur.com/Kk7tq6R.png)
-
-### Display an isometric head of the player using [Cravatar.eu](http://cravatar.eu/).
-  
-  > **Note:** This service is not provided by us and is **not open source**. We have no control over the returned images.  
-**Use it at your own risk.**
-
-  ![](https://cloud.githubusercontent.com/assets/3035868/3996141/b9e11636-2931-11e4-9060-1aef52388dab.png)
-
-  1. **Display the default isometric head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
-    Add this to your `Default` configuration section:
-
-    ```yaml
-      Favicon:
-        URLs:
-        # char is the name of the default skin
-        - http://cravatar.eu/head/char/64.png
-    ```
-
-  2. **Display the player's isometric head as favicon!**  
-    Add this to your `Personalized` configuration section:
-
-    ```yaml
-      Favicon:
-        URLs:
-        - http://cravatar.eu/head/%player%/64.png
-    ```
-
-  > **Note:** If you want to add the helm of the skin to the perspective head you can use `helmhead` in the URL instead of `head`.
