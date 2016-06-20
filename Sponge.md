@@ -38,7 +38,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 The permission for all commands is `serverlistplus.admin`.
 
 ## Download
-Download [ServerListPlus v3.4.5](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.5/ServerListPlus-3.4.5-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
+Download [ServerListPlus v3.4.6](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.6/ServerListPlus-3.4.6-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
 
 ### Development Builds
 You can download unsupported development builds from the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
