@@ -35,8 +35,8 @@ Do you want to use the head of the player as favicon? That's easy! You can do th
   ```yaml
     Favicon:
       Heads:
-      # char is the name of the default skin
-      - char
+      # Default skin
+      - steve
   ```
 
 2. **Display the player's head as favicon!**  
@@ -46,7 +46,7 @@ Do you want to use the head of the player as favicon? That's easy! You can do th
     Favicon:
       # Use the head of the player's skin
       Heads:
-      - '%player%'
+      - '%uuid%'
   ```
 
 > **Note:** If you want to add the helm of the skin to the favicon you can use `Helms` instead of `Heads`.
