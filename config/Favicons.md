@@ -83,21 +83,21 @@ Here are some additional examples of the favicon configuration so you can unders
   1. **Display the default perspective head (Steve) as default favicon** (for unknown players) - skip this step if you want to use your server icon instead.  
     Add this to your `Default` configuration section:
 
-    ```yaml
-      Favicon:
-        URLs:
-        # Visage uses X-Steve to indicate the default skin
-        - https://visage.surgeplay.com/head/64/X-Steve
-    ```
+  ```yaml
+    Favicon:
+      URLs:
+      # Visage uses X-Steve to indicate the default skin
+      - https://visage.surgeplay.com/head/64/X-Steve
+  ```
 
   2. **Display the player's perspective head as favicon!**  
     Add this to your `Personalized` configuration section:
 
-    ```yaml
-      Favicon:
-        URLs:
-        - https://visage.surgeplay.com/head/64/%_uuid_%
-    ```
+  ```yaml
+    Favicon:
+      URLs:
+      - https://visage.surgeplay.com/head/64/%_uuid_%
+  ```
 
 > **Note:** You *must* use https, and not http. The helm will always be included in the response. At this time, there is no way to disable it.
 
