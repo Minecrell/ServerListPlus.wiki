@@ -52,3 +52,51 @@ public void onLoad() {
     });
 }
 ```
+
+# Maven repository
+ServerListPlus is available on the `repo.minecrell.net` Maven repository:
+
+### Gradle
+
+```gradle
+repositories {
+    maven {
+        name = 'minecrell'
+        url = 'https://repo.minecrell.net/releases'
+    }
+}
+
+dependencies {
+    compile 'net.minecrell:ServerListPlus:3.4.9' // Core
+    compile 'net.minecrell:ServerListPlus:3.4.9:<platform>' // e.g. 'Bukkit', includes core
+}
+```
+
+### Maven
+```xml
+    <repositories>
+        <repository>
+            <id>minecrell</id>
+            <url>https://repo.minecrell.net/releases</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <!-- Core -->
+        <dependency>
+            <groupId>net.minecrell</groupId>
+            <artifactId>ServerListPlus</artifactId>
+            <version>3.4.9</version>
+        </dependency>
+
+        <!-- e.g. 'Bukkit', includes core -->
+        <dependency>
+            <groupId>net.minecrell</groupId>
+            <artifactId>ServerListPlus</artifactId>
+            <version>3.4.9</version>
+            <classifier>Bukkit</classifier>
+        </dependency>
+    </dependencies>
+```
+
+> **Tip:** Snapshots are available at `https://repo.minecrell.net/snapshots`
