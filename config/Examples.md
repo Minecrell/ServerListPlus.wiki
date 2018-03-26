@@ -35,7 +35,7 @@ Personalized:
     &7[&a&lPvP&7], [&a&lMinigames&7], and much more!
   Favicon:
     Heads:
-    - '%player%'
+    - '%uuid%'
 Banned:
   Description:
   - |-
