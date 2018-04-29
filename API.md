@@ -77,7 +77,7 @@ dependencies {
     <repositories>
         <repository>
             <id>minecrell</id>
-            <url>https://repo.minecrell.net/releases</url>
+            <url>https://repo.minecrell.net/snapshots</url>
         </repository>
     </repositories>
 
@@ -86,14 +86,14 @@ dependencies {
         <dependency>
             <groupId>net.minecrell</groupId>
             <artifactId>ServerListPlus</artifactId>
-            <version>3.4.9</version>
+            <version>3.4.9-SNAPSHOT</version>
         </dependency>
 
         <!-- e.g. 'Bukkit', includes core -->
         <dependency>
             <groupId>net.minecrell</groupId>
             <artifactId>ServerListPlus</artifactId>
-            <version>3.4.9</version>
+            <version>3.4.9- SNAPSHOT</version>
             <classifier>Bukkit</classifier>
         </dependency>
     </dependencies>
