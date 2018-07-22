@@ -8,10 +8,10 @@ The plugin supports these placeholders:
 - `%online%` - The count of online players currently on the server.
 - `%max%` - The maximal player count possible on the server.
 - `%random_player%` - A random player currently playing on the server.
-- `%last_online_duration%`, `%last_online_precise_duration%`, `%last_online_date%`, `%last_online_datetime%` - The duration since the last time the player was online, or the date. (**Requires ServerListPlus v3.4.5 or newer**)
-- `%ban_reason%` - The reason the player is banned (if banned). (**Requires ServerListPlus v3.4.5 or newer**)
-- `%ban_operator%` - The operator that banned the player (if banned). (**Requires ServerListPlus v3.4.5 or newer**)
-- `%ban_expiration_date%`, `%ban_expiration_datetime%` - When the ban of the player will expire. (**Requires ServerListPlus v3.4.5 or newer**)
+- `%last_online_duration%`, `%last_online_precise_duration%`, `%last_online_date%`, `%last_online_datetime%` - The duration since the last time the player was online, or the date. (**Requires ServerListPlus v3.5.0 or newer**)
+- `%ban_reason%` - The reason the player is banned (if banned). (**Requires ServerListPlus v3.5.0 or newer**)
+- `%ban_operator%` - The operator that banned the player (if banned). (**Requires ServerListPlus v3.5.0 or newer**)
+- `%ban_expiration_date%`, `%ban_expiration_datetime%` - When the ban of the player will expire. (**Requires ServerListPlus v3.5.0 or newer**)
 
 There are also placeholders that take an argument when they're used:
 
@@ -40,7 +40,7 @@ You can add a list of random player names in a customizable format using this pl
   ```
 
 ## Time placeholders and formats
-Quite a few placeholders support time and date formats (**Requires ServerListPlus v3.4.5 or newer**). The placeholders are: `%last_online_duration%`, `%last_online_precise_duration%`, `%last_online_date%`, `%last_online_datetime%`, `%ban_expiration_date%`, `%ban_expiration_datetime%`  
+Quite a few placeholders support time and date formats (**Requires ServerListPlus v3.5.0 or newer**). The placeholders are: `%last_online_duration%`, `%last_online_precise_duration%`, `%last_online_date%`, `%last_online_datetime%`, `%ban_expiration_date%`, `%ban_expiration_datetime%`  
 The general syntax is: `%xxx(|format)(@locale)%`. Placeholders ending in `date` (e.g. `%last_online_date%`), will only display the date, and placeholders ending in `datetime` will display both date and time (e.g. `%ban_expiration_datetime%`). This is probably quite confusing first, so let's explain this in detail:
 
 - The parameters in the brackets are all optional.
