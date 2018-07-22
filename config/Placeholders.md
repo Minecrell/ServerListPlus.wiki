@@ -16,9 +16,6 @@ The plugin supports these placeholders:
 There are also placeholders that take an argument when they're used:
 
 - `%online@server%`, `%online@world%` - The count of online players currently on a specific server or world. The first is for BungeeCord, the second one for Bukkit/Spigot. Replace `server` or `world` with the name.
-- `%last_online_duration@locale%`, `%last_online_precise_duration@locale%`, `%last_online_date@locale%`, `%last_online_datetime@locale%`, `%ban_expiration_date@locale%`, `%ban_expiration_datetime@locale%` - Sets the locale of how the date is being rendered.
-- `%last_online_date|format%`, `%last_online_datetime|format%`, `%ban_expiration_date|format%`, `%ban_expiration_datetime|format%` - Sets the format of how the date is being rendered. Normal POSIX formatting
-- `%last_online_date|format@locale%`, `%last_online_datetime|format@locale%`, `%ban_expiration_date|format@locale%`, `%ban_expiration_datetime|format@locale%` - Set format and locale of the date being rendered. (First `|`, then `@`!)
 
 
 ## Random player list
@@ -40,4 +37,24 @@ You can add a list of random player names in a customizable format using this pl
 
   ```
   &a%random_players@world,3|, %
+  ```
+
+## Time placeholders and formats
+Quite a few placeholders support time and date formats. The placeholders are: `%last_online_duration%`, `%last_online_precise_duration%`, `%last_online_date%`, `%last_online_datetime%`, `%ban_expiration_date%`, `%ban_expiration_datetime%`  
+The general syntax is: `%xxx(|format)(@locale)%`. Placeholders ending in `date` (e.g. `%last_online_date%`), will only display the date, and placeholders ending in `datetime` will display both date and time (e.g. `%ban_expiration_datetime%`). This is probably quite confusing first, so let's explain this in detail:
+
+- The parameters in the brackets are all optional.
+- The format can either be  one of `short`, `medium`, `long`, or `full`, which defines how much of the date is included, like if the month names are also included for example, or a custom datetime format, see https://www.w3.org/TR/NOTE-datetime for details.
+- The locale defines how the shorthand formats look and also localizes things like weekdays or month names.
+
+### Examples
+- Prints the date in the default German format:
+
+  ```
+  %ban_expiration_datetime@de%
+  ```
+- Prints the date in full Spanish format:
+
+  ```
+  %ban_expiration_datetime|full@es%
   ```
