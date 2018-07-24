@@ -9,7 +9,7 @@ You can download the plugin from these official download sites:
 - [SpigotMC](http://www.spigotmc.org/resources/serverlistplus.241/)
 - [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/) (Possibly outdated)
 - [Sponge](https://forums.spongepowered.org/t/7520?u=minecrell)
-- [Development Builds](https://ci.minecrell.net/job/ServerListPlus/) (unstable, not recommended)
+- [Development Builds](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/) (unstable, not recommended)
 
 # Installation
 1.  Make sure you are either running a Bukkit, Spigot, Paper, BungeeCord, Waterfall or Sponge server. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
