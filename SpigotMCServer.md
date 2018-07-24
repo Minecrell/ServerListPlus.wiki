@@ -32,7 +32,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 5.  After you have customized the configuration to your likings you can reload the configuration with the `reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
 
 ## Development Builds
-You can download unsupported development builds on the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk. **Make sure to download the `-Server.jar`.**
+You can download unsupported development builds on the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). Use them at your own risk. **Make sure to download the `-Server.jar`.**
 
 # Configuration
 The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
