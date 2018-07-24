@@ -4,9 +4,9 @@
 The plugin already provides a lot of placeholders by default, however you may feel like you want to add your own ones for your plugins. You can use the API to add custom placeholders.
 
 ## Overview
-The Replacement API is divided in 2 parts: static replacers and dynamic replacers. The static replacers are applied _once_ when the configuration is reloaded. Dynamic replacers are called on each server status ping to provide the latest information - however when the configuration is reloaded the plugin will check if the message actually contains a replacer and only then it will be called.
+The Replacement API is divided in 2 parts: static replacers and dynamic replacers. The static replacers are applied _once_ when the configuration is reloaded. Dynamic replacers are called on each server status ping to provide the latest information.
 
-Because all replacements are registered when the configuration is reloaded it is important that you register your custom replacements before the plugin will be enabled. This might be fixed in a future version.
+**Note:** Because all replacements are registered when the configuration is reloaded it is important that you register your custom replacements before the plugin will be enabled. This might be fixed in a future version.
 
 ### Usage
 
