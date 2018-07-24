@@ -41,7 +41,7 @@ The permission for all commands is `serverlistplus.admin`.
 Download [ServerListPlus v3.4.7](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.7/ServerListPlus-3.4.7-Universal.jar) (stable) from [GitHub Releases](https://github.com/Minecrell/ServerListPlus/releases).
 
 ### Development Builds
-You can download unsupported development builds from the [Jenkins Server](https://ci.minecrell.net/job/ServerListPlus/). Use them at your own risk.
+You can download unsupported development builds from the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). Use them at your own risk.
 
 ### Source
 The source is available licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0) on [GitHub](https://git.io/slp).
