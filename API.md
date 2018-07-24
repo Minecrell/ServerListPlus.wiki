@@ -1,3 +1,5 @@
+> **Contents:** [Replacement API](#replacement-api) | [Ban API](#ban-api) | [Maven repository](#maven-repository)
+
 # Replacement API
 > Requires [ServerListPlus v3.3](https://github.com/Minecrell/ServerListPlus/releases/tag/3.3) or newer. The older versions of the API are not documented.
 
