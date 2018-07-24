@@ -13,7 +13,7 @@ The status configuration is divided in 2 sections:
   - BungeeBan (Bungee)
   - MaxBans (Spigot)
 
-Additionally you can define custom [Virtual Host configurations](Virtual-Hosts) for usage together with Forced Hosts, for example. Refer to the page for more information.
+Additionally you can define custom [Virtual Host configurations](Virtual-Hosts) for usage together with Forced Hosts, for example. Refer to [Virtual Hosts](Virtual-Hosts) for more information.
 
 # Configuration
 In each of the sections above you can customize your status features. We stay close to the protocol specification to allow the maximum of customization so the structure of this configuration _may_ change in the future. Here is the structure, click on a part to get more information about it):
