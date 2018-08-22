@@ -14,7 +14,7 @@ ServerListPlus can load the plugin from a lot of different sources.
 - `URLs` - Load from the Internet using a specified URL.
 - `Heads` - Load favicon using a skin name. See [Player Heads](#player-heads) for more information. <sup>[v3.2.2+](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2)</sup>
 - `Helms` - Works like `Heads` but adds the helm to the favicon additionally. <sup>[v3.2.2+](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2)</sup>
-- `Encoded` - _Advanced use only._ Embed favicons directly into your configuration as [Base64](http://de.wikipedia.org/wiki/Base64) encoded image string.
+- `Encoded` - _Advanced use only._ Embed favicons directly into your configuration as [Base64](http://en.wikipedia.org/wiki/Base64) encoded image string.
 
 ## Configuration
 The configuration of the favicons is done in the `Favicon` section of the server status configuration. You can add a new list with entries for all of the supported sources above. If you add multiple sources one will be randomly chosen. Please refer to [the examples](#additional-examples) for some examples.
