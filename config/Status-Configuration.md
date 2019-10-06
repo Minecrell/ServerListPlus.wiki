@@ -7,7 +7,7 @@ The server status ping allows you to customize nearly all aspects of your server
 The status configuration is divided in 2 sections:
 - `Default` - This section is the default section that is used if the other section isn't used.
 - `Personalized` - This section is used if the player had already joined the server once and therefore you can use his name (`%player%`) to personalize your server status ping.
-- `Banned` - This section is used if the player is banned on the server. On the standalone server it is assumed the player is NOT banned. (**Requires ServerListPlus v3.4.5 or newer**) Built in support is provided for these ban plugins (**Requires ServerListPlus v3.5.0 or newer**):
+- `Banned` - This section is used if the player is banned on the server. On the standalone server it is assumed the player is NOT banned. (**Requires ServerListPlus v3.4.5 or newer**) Built-in support is provided for these ban plugins (**Requires ServerListPlus v3.5.0 or newer**):
   - AdvancedBan (Bungee, Spigot)
   - BanManager (Spigot)
   - BungeeBan (Bungee)
