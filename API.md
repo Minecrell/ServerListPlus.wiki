@@ -56,7 +56,7 @@ public void onLoad() {
 ```
 
 # Ban API
-While there is built in support for a few ban plugins, you can add support for your own plugin.
+> Requires ServerListPlus v3.5 or newer (not yet released, use the development builds for now).
 
 First you need to implement the interface `net.minecrell.serverlistplus.core.player.ban.BanProvider`.
 
