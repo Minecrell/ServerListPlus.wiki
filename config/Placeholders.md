@@ -63,3 +63,22 @@ The general syntax is: `%xxx(|format)(@locale)%`. Placeholders ending in `date` 
   ```
   %ban_expiration_datetime|full@es%
   ```
+
+## [PlaceholderAPI]
+> **Experimental:** Requires [ServerListPlus v3.5.0](https://github.com/Minecrell/ServerListPlus/releases/tag/3.5.0) or newer (use the development builds).
+
+On Bukkit, you can use the placeholders provided by [PlaceholderAPI] (> 2.5k placeholders supported). A full list is available in the [PlaceholderAPI Wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). There are also integrations available for many other plugins.
+
+**Important:** To avoid conflicts with its own placeholders, ServerListPlus uses the _bracket_ syntax for the PlaceholderAPI placeholders. For example, to print the server uptime, **do not use** `%server_uptime%` like suggested in the PlaceholderAPI wiki. Instead use it like the following:
+
+```yaml
+  Description:
+  - |-
+    Uptime: {server_uptime}
+```
+
+Otherwise the syntax is the same, and you can use all of the placeholders documented in the PlaceholderAPI wiki with this syntax.
+
+**Note:** Many placeholders depend on having the player online. It is possible to use some player-specific placeholders in the `Personalized` section, but not all information is available in that case.
+
+[PlaceholderAPI]: https://github.com/PlaceholderAPI/PlaceholderAPI
