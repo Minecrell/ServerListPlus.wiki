@@ -73,6 +73,20 @@ Here are some additional examples of the favicon configuration so you can unders
       - icons
   ```
 
+### Remove favicon
+If you have a favicon set by default but want to remove it (e.g. for a virtual host) you can use:
+
+```yaml
+  Favicon: off
+```
+
+Or alternatively:
+
+```yaml
+  Favicon:
+    Disabled: yes
+```
+
 ### Display a perspective head of the player using [Visage](https://visage.surgeplay.com/).
   
   > **Note:** This service is not provided by us, but it is [open source](https://github.com/unascribed/Visage). We have no control over the returned images.  
