@@ -26,7 +26,7 @@ You can download the plugin from these official download sites:
 - `/slp disable` - Disable the plugin and stop modifying the status ping.
 - `/slp clean <favicons/players/requests>` - Delete all entries from the specified cache.
 
-If `/slp` is used by another plugin you can also use `/serverlistplus` instead. The permission for all commands is `serverlistplus.admin`.
+If `/slp` is used by another plugin you can also use `/serverlistplus` instead. The permission to use the commands without making any changes (e.g. show version) is `serverlistplus.command`. `serverlistplus.admin` is required to make changes (e.g. reload configuration).
 
 # Source
 The plugin is completely open source and released under the terms and conditions of the [GNU General Public License](http://www.gnu.org/licenses/gpl-3.0). You are free to redistribute and/or modify it to your likings, but please add a link to the [GitHub Page](http://git.io/slp) of the plugin and redistribute it under a compatible license.
