@@ -38,6 +38,39 @@ Editing the status descriptions is probably the easiest feature in the configura
 ```
 For more information on the syntax, please refer to the [Configuration Usage page](Configuration#usage).
 
+## Formatting codes
+You can use formatting codes for colors/formatting such as `&c` (red) or `&l` bold. See [Formatting codes on the Minecraft Wiki](https://minecraft.fandom.com/wiki/Formatting_codes) for details.
+
+## RGB colors
+> **Note:** ServerListPlus 3.5.0 required (although it works sometimes with the alternative syntax on older versions).
+
+Minecraft 1.16 supports using arbitrary RGB colors in descriptions. They can also be used in ServerListPlus by using `&#rrggbb`, for example:
+
+```yaml
+  - |-
+    &#45bf55A Minecraft Server.
+    &#0288d1Now with RGB colors. &#ffbe00N&#ffa500i&#fe8a00c&#fa6f10e&#f4511e!
+```
+
+![](https://user-images.githubusercontent.com/3035868/116819141-f760ca80-ab6e-11eb-8505-600c090fa929.png)
+
+### Gradients
+This is particularly useful to create color gradients (like for the `Nice!` above). ServerListPlus does not support creating them automatically, but you can create them manually. Use for example https://colordesigner.io/gradient-generator to get the color steps between two colors, then put the hex colors in front of each character.
+
+**Note:** It should be easy to create some web tool, script or something similar for this. If you would like to make one, feel free to link it here!
+
+### Alternative syntax
+Spigot/BungeeCord primarily support RGB colors using an alternative syntax: `&#rrggbb` becomes `&x&r&r&g&g&b&b`. ServerListPlus handles translation from the easier readable `&#rrggbb` automatically, but you can also use the alternative syntax if you want.
+
+```yaml
+  Description:
+  - |-
+    &x&4&5&b&f&5&5A Minecraft Server.
+    &x&0&2&8&8&d&1Now with RGB colors. &x&f&f&b&e&0&0N&x&f&f&a&5&0&0i&x&f&e&8&a&0&0c&x&f&a&6&f&1&0e&x&f&4&5&1&1&e!
+```
+
+**WARNING:** Prolonged exposure to over-complicated color codes like `&x&r&r&g&g&b&b` may cause serious eye and brain damage. You have been warned!
+
 # Player Hover Messages
 The player hover message is displayed if you hover the player count in the server list of the client. It is implemented by using the container where player names currently playing on the server are normally displayed. Because of that, it might be possible that some server lists display that wrong. Here is an example:
 
