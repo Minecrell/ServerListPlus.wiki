@@ -52,7 +52,7 @@ Minecraft 1.16 supports using arbitrary RGB colors in descriptions. They can als
     &#0288d1Now with RGB colors. &#ffbe00N&#ffa500i&#fe8a00c&#fa6f10e&#f4511e!
 ```
 
-![](https://user-images.githubusercontent.com/3035868/116819141-f760ca80-ab6e-11eb-8505-600c090fa929.png)
+![](https://user-images.githubusercontent.com/3035868/116819285-c59c3380-ab6f-11eb-94b7-31f907a890b3.png)
 
 ### Gradients
 This is particularly useful to create color gradients (like for the `Nice!` above). ServerListPlus does not support creating them automatically, but you can create them manually. Use for example https://colordesigner.io/gradient-generator to get the color steps between two colors, then put the hex colors in front of each character.
