@@ -47,17 +47,25 @@ You can use formatting codes for colors/formatting such as `&c` (red) or `&l` bo
 Minecraft 1.16 supports using arbitrary RGB colors in descriptions. They can also be used in ServerListPlus by using `&#rrggbb`, for example:
 
 ```yaml
+  Description:
   - |-
-    &#45bf55A Minecraft Server.
-    &#0288d1Now with RGB colors. &#ffbe00N&#ffa500i&#fe8a00c&#fa6f10e&#f4511e!
+    &#45bf55A Minecraft &#0288d1Server.
+    %gradient#ffbe00#f4511e%Now with RGB colors. Nice!%gradient%
 ```
 
-![](https://user-images.githubusercontent.com/3035868/116819285-c59c3380-ab6f-11eb-94b7-31f907a890b3.png)
+![](https://user-images.githubusercontent.com/3035868/117149387-77797100-adb7-11eb-9751-58d75e66bf98.png)
 
 ### Gradients
-This is particularly useful to create color gradients (like for the `Nice!` above). ServerListPlus does not support creating them automatically, but you can create them manually. Use for example https://colordesigner.io/gradient-generator to get the color steps between two colors, then put the hex colors in front of each character.
+This is particularly useful to create color gradients (like for second line above). The `%gradient...%` placeholder helps to create them. It is used with two or more colors appended to the `%gradient` as you can see in the example above. It always ends with `%gradient%` after the text. You can also use other placeholders inside it, e.g.:
 
-**Note:** It should be easy to create some web tool, script or something similar for this. If you would like to make one, feel free to link it here!
+```yaml
+  Description:
+  - |-
+    %gradient#ffbe00#f4511e%Now with RGB colors. Hello %player%!%gradient%
+    %gradient#45bf55#00abd8#45bf55%|||||||||||||||||||||||||||||||| %online%/%max% ||||||||||||||||||||||||||||||||%gradient%
+```
+
+![](https://user-images.githubusercontent.com/3035868/117150876-d8ee0f80-adb8-11eb-8509-c952af60644a.png)
 
 ### Alternative syntax
 Spigot/BungeeCord primarily support RGB colors using an alternative syntax: `&#rrggbb` becomes `&x&r&r&g&g&b&b`. ServerListPlus handles translation from the easier readable `&#rrggbb` automatically, but you can also use the alternative syntax if you want.
