@@ -11,4 +11,3 @@
     - [Examples](Examples)
 - [Standalone Server](Standalone-Server)
 - [Developer API](API)
-- [Plugin Statistics](Plugin-Statistics)
