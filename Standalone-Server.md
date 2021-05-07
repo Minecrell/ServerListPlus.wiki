@@ -42,3 +42,15 @@ There are also a few specific options for the Server implementation only, inside
         &aWelcome %player%! We're currently doing maintenance on our server.
         &ePlease try again later! :)
     ```
+
+## Minecraft Version
+By default, the server will always look like it is outdated (and therefore display the outdated version name). If you want, you can configure ServerListPlus to send a particular _protocol version_ back. The protocol version is a numeric identifier for a particular Minecraft version. A list of protocol versions can be found here: https://wiki.vg/Protocol_version_numbers
+
+For example, to make the server appear as 1.16.5, you could use:
+
+```yaml
+  Version:
+    Protocol: 754
+```
+
+Note: This is part of the `!Status` section, similar to the [outdated version name](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#outdated-version).
