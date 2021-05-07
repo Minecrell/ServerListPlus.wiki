@@ -73,13 +73,13 @@ Gradients can be made **bold**, _italic_, <u>underline</u>, ~strikethrough~, or 
 ```yaml
   Description:
   - |-
-    %gradient#45bf55#00abd8#45bf55%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
-    %gradient#45bf55#00abd8#45bf55%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
+    %gradient#F0C755#94090D#F0C755%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
+    %gradient#45BF55#2A4858#45BF55%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
 ```
 
 This has all formattings combined. Try it, it looks kinds of fun (animated on the client):
 
-![](https://user-images.githubusercontent.com/3035868/117491275-455f3f00-af70-11eb-861b-dabddcb99150.png)
+![](https://user-images.githubusercontent.com/3035868/117491657-c4547780-af70-11eb-9e81-46c4dd52ac05.png)
 
 ### Alternative syntax
 Spigot/BungeeCord primarily support RGB colors using an alternative syntax: `&#rrggbb` becomes `&x&r&r&g&g&b&b`. ServerListPlus handles translation from the easier readable `&#rrggbb` automatically, but you can also use the alternative syntax if you want.
