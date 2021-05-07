@@ -67,6 +67,20 @@ This is particularly useful to create color gradients (like for second line abov
 
 ![](https://user-images.githubusercontent.com/3035868/117150876-d8ee0f80-adb8-11eb-8509-c952af60644a.png)
 
+#### Formatting
+Gradients can be made **bold**, _italic_, <u>underline</u>, ~strikethrough~, or obfuscated using [Formatting Codes](https://minecraft.fandom.com/wiki/Formatting_codes#Formatting_codes). **However, note that formatting codes can only be used at the very beginning of a gradient at the moment.** It is not possible to make only a part of the gradient bold.
+
+```yaml
+  Description:
+  - |-
+    %gradient#45bf55#00abd8#45bf55%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
+    %gradient#45bf55#00abd8#45bf55%&l&m&n&o&k|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||%gradient%
+```
+
+This has all formattings combined. Try it, it looks kinds of fun (animated on the client):
+
+![](https://user-images.githubusercontent.com/3035868/117491275-455f3f00-af70-11eb-861b-dabddcb99150.png)
+
 ### Alternative syntax
 Spigot/BungeeCord primarily support RGB colors using an alternative syntax: `&#rrggbb` becomes `&x&r&r&g&g&b&b`. ServerListPlus handles translation from the easier readable `&#rrggbb` automatically, but you can also use the alternative syntax if you want.
 
