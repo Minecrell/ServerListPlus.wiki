@@ -21,18 +21,24 @@ There are also placeholders that take an argument when they're used:
 
 
 ## Random player list
-You can add a list of random player names in a customizable format using this placeholder. The general synax is: `%random_players(@server)(,limit)(|separator)%`. This is probably quite confusing first, so let's explain this in detail:
+You can add a list of random player names in a customizable format using this placeholder. The general syntax is: `%random_players(@server)(,limit)(|separator)%`. This is probably quite confusing first, so let's explain this in detail:
 
 - The parameters in the brackets are all optional.
 - The server specifies the server or world the player names are taken from.
 - The limit specifies how many players should be displayed at maximum.
-- The separator is inserted between every of the player names.
+- The separator is inserted between every of the player names. You can specify multiple separators, e.g. to have multiple players on one line (see below).
 
 ### Examples
 - A green player list, with max. 5 players each on his own line:
 
   ```
   &a%random_players,5|
+  &a%
+  ```
+- A green player list, with max. 15 players, 3 on each line:
+
+  ```
+  &a%random_players,15|, |, |
   &a%
   ```
 - A green player list with max. 3 players from the world `world`, on one line (separated with `,`):
