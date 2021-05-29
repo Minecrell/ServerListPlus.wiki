@@ -55,6 +55,22 @@ Minecraft 1.16 supports using arbitrary RGB colors in descriptions. They can als
 
 ![](https://user-images.githubusercontent.com/3035868/117149387-77797100-adb7-11eb-9751-58d75e66bf98.png)
 
+### Fallback colors
+RGB colors are only supported starting with Minecraft 1.16. However, sometimes outdated clients might ping your server. By default, ServerListPlus will remove all RGB color codes for outdated client (`StripRGBIfOutdated` is enabled by default).
+
+You can use this to place a classic color code (e.g. `&c`) immediately before RGB color codes. This classic color code is then used for outdated clients, e.g.:
+
+```yaml
+  Description:
+  - |-
+    &a&#45bf55A Minecraft &#0288d1Server.
+    &e%gradient#ffbe00#f4511e%Now with RGB colors. Nice!%gradient%
+```
+
+This will look exactly as above on Minecraft 1.16, but instead of having no colors on older Minecraft versions, there are now fallback colors:
+
+![](https://user-images.githubusercontent.com/3035868/120077662-c8754000-c0ab-11eb-98a9-4eb8c401c8ff.png)
+
 ### Gradients
 This is particularly useful to create color gradients (like for second line above). The `%gradient...%` placeholder helps to create them. It is used with two or more colors appended to the `%gradient` as you can see in the example above. It always ends with `%gradient%` after the text. You can also use other placeholders inside it, e.g.:
 
