@@ -9,7 +9,7 @@ As of [ServerListPlus v3.1](https://github.com/Minecrell/ServerListPlus/releases
 While configuring the custom player slot format is quite easy, using that feature has also some downsides. If you want to use this feature, please take some minutes and make sure you understand them!
 
 - **Your server version will be changed!** The custom player slots are displayed at the place of the outdated server version. So it is basicly the same as pinging your server with an older client version. Some server lists may use it to display the Minecraft version of your server. _This will no longer work._
-- **The Minecraft client will display the server as outdated.** This includes the red icon as seen in the example above. If they hover the icon it will display `Client out of date`. There is no way to fix that from the plugin - Mojang would need to fix that in the client.
+- **The Minecraft client will display the server as outdated.** This includes the red icon as seen in the example above. If they hover the icon it will display `Client out of date` or `Incompatible version!`. There is no way to fix that from the plugin - Mojang would need to fix that in the client.
 
 ## Configuration
 > Requires [ServerListPlus v3.2.2](https://github.com/Minecrell/ServerListPlus/releases/tag/3.2.2) or newer. See the [page history](https://github.com/Minecrell/ServerListPlus/wiki/Custom-Slots/e39b6d6a0d86f4d90f313b1b0c76f6b1154afac8) for older versions of the plugin. (Updating is recommended.)
