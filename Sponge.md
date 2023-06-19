@@ -28,7 +28,7 @@ ServerListPlus is also available as [standalone server](https://www.spigotmc.org
  1. Download the plugin and copy it to the mods folder.
  2. Restart the server.
  3. The configuration is located in the `config/serverlistplus` folder and is called `ServerListPlus.yml`. [The wiki page](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration) explains the main part of the configuration quite well.
- 4. By default the plugin will do nothing until it is enabled using `/slp enable`. This is because I don't want it to touch anything until it is fully configured.
+4.  After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
 
 ## Commands & Permissions
 - `/slp` - Display an information page about the plugin and list all available commands.
