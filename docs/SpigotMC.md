@@ -24,7 +24,8 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 - Sponge
 - BungeeCord
 - Velocity
-- [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/)
+
+ServerListPlus is also available as [standalone server](https://www.spigotmc.org/resources/serverlistplusserver.20301/) that can be used independent from other server implementations e.g. during maintenance.
 
 **When using Spigot, the latest release of ProtocolLib is required for most features to work. When using Paper, all functionality is also available WITHOUT ProtocolLib.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
 
