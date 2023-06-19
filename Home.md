@@ -1,9 +1,9 @@
 [ServerListPlus](http://git.io/slp) provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for:
 - Bukkit/Spigot/Paper/Folia
-- CanaryMod
-- Sponge
 - BungeeCord
 - Velocity
+- Sponge
+- CanaryMod
 
 **Note:** Unfortunately the wiki is no longer publicly editable because of abuse. Please create an issue if you would like to suggest a change!
 
