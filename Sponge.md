@@ -17,7 +17,7 @@
 ## Installation
 [ServerListPlus](https://git.io/slp) currently supports:
 
-- Bukkit/Spigot/Paper
+- Bukkit/Spigot/Paper/Folia
 - CanaryMod
 - Sponge
 - BungeeCord
