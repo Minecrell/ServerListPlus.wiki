@@ -17,9 +17,16 @@
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 # Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](https://aquifermc.org/resources/serverlistplus.10/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](https://aquifermc.org/resources/serverlistplus.10/), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
+[ServerListPlus](https://git.io/slp) currently supports:
 
-**The latest release of ProtocolLib is required for most features to work on Bukkit/Spigot/Paper servers.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
+- Bukkit/Spigot/Paper
+- CanaryMod
+- Sponge
+- BungeeCord
+- Velocity
+- [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/)
+
+**When using Spigot, the latest release of ProtocolLib is required for most features to work. When using Paper, all functionality is also available WITHOUT ProtocolLib.** You can download it from: https://www.spigotmc.org/resources/protocollib.1997/
 
 1.  Download the plugin and copy it in your plugins folder.
 2.  Restart your server to load the plugin.
