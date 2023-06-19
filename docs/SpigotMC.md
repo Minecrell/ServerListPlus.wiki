@@ -19,7 +19,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 # Installation
 [ServerListPlus](https://git.io/slp) currently supports:
 
-- Bukkit/Spigot/Paper
+- Bukkit/Spigot/Paper/Folia
 - CanaryMod
 - Sponge
 - BungeeCord
