@@ -1,4 +1,4 @@
-[ServerListPlusServer](TODO) is a standalone server implementation of [ServerListPlus](https://git.io/slp). It can be run independently from any server implementation.
+[ServerListPlusServer](https://www.spigotmc.org/resources/serverlistplusserver.20301/) is a standalone server implementation of [ServerListPlus](https://git.io/slp). It can be run independently from any server implementation.
 
 ### Use cases
 ServerListPlusServer runs independently from any server implementation as its own server, and can be launched just like a Minecraft server by running the JAR file. Because of that, it can be used as a lightweight and fast server that only provides the status ping for the server list.
