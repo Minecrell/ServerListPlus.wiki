@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/tOk5xZ2.png)
 
+**IMPORTANT NOTE:** ServerListPlus is no longer receiving new features and is only updated to fix bugs or compatibility issues.
+
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
