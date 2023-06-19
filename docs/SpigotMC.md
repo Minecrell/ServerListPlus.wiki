@@ -23,10 +23,10 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 [ServerListPlus](https://git.io/slp) currently supports:
 
 - Bukkit/Spigot/Paper/Folia
-- CanaryMod
-- Sponge
 - BungeeCord
 - Velocity
+- Sponge
+- CanaryMod
 
 ServerListPlus is also available as [standalone server](https://www.spigotmc.org/resources/serverlistplusserver.20301/) that can be used independent from other server implementations e.g. during maintenance.
 
