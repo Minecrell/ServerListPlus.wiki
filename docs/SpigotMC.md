@@ -27,7 +27,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 4.  After you have customized the configuration to your likings you can enable the plugin by executing the `/serverlistplus enable` command. The plugin will stay disabled until you execute this command.
 
 ## Development Builds
-You can download unsupported development builds on the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). Use them at your own risk.
+You can download the latest experimental development builds on the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). They may provide better support for recent Minecraft versions. 
 
 # Configuration
 The configuration file is located in the plugin folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
