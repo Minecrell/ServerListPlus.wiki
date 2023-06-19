@@ -11,7 +11,7 @@ ServerListPlusServer runs independently from any server implementation as its ow
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
-- [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions)
+- [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) with [RGB colors and gradients](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#rgb-colors)
 - [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or use the player's head for example
 - [**Maximum player count**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
 - [**Custom player slot format**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
@@ -23,7 +23,7 @@ ServerListPlusServer runs independently from any server implementation as its ow
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 # Installation
-[ServerListPlus](https://git.io/slp) is currently supported on [Bukkit](http://dev.bukkit.org/bukkit-plugins/serverlistplus/), [Spigot](https://www.spigotmc.org/resources/serverlistplus.241/), [Paper](https://aquifermc.org/resources/serverlistplus.10/), [BungeeCord](https://www.spigotmc.org/resources/serverlistplus.241/), [Waterfall](https://aquifermc.org/resources/serverlistplus.10/), Canary, [Sponge](https://forums.spongepowered.org/t/serverlistplus/7520?u=minecrell) and as [Standalone Server](https://www.spigotmc.org/resources/serverlistplusserver.20301/).
+This is the standalone server of ServerListPlus that is independent from any server implementation. You can also install ServerListPlus [as plugin for Bukkit/Spigot/Paper, CanaryMod, Sponge, BungeeCord or Velocity](https://www.spigotmc.org/resources/serverlistplus.241/).
 
 1.  Download the server-JAR and copy it to a folder.
 2.  Start the JAR from the command line, e.g. `java -jar server.jar`
@@ -32,7 +32,7 @@ The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki
 5.  After you have customized the configuration to your likings you can reload the configuration with the `reload` command. If you've changed the port you need to stop the server first (type `stop`) and start it again.
 
 ## Development Builds
-You can download unsupported development builds on the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). Use them at your own risk. **Make sure to download the `-Server.jar`.**
+You can download the latest experimental development builds on the [Jenkins Server](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/). They may provide better support for recent Minecraft versions. **Make sure to download the `-Server.jar`.**
 
 # Configuration
 The configuration file is located in the current folder: `ServerListPlus.yml`. Please refer to [the configuration page](https://github.com/Minecrell/ServerListPlus/wiki/Configuration) for more information.
