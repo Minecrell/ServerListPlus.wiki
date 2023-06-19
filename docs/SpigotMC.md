@@ -2,15 +2,10 @@
 
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
-**Note:** If you're using ServerListPlus on Spigot and you're not using 1.8.3 or newer you need to use special versions of ServerListPlus:
-
-- Spigot 1.8: [ServerListPlus v3.4.7-1.8](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.7/ServerListPlus-3.4.7-Bukkit-1.8.jar)
-- Bukkit/Spigot 1.7.x or Spigot 1.8 protocol hack: [ServerListPlus v3.4.7-1.7.X](https://github.com/Minecrell/ServerListPlus/releases/download/3.4.7/ServerListPlus-3.4.7-Bukkit-1.7.X.jar)
-
 ## Features
 [ServerListPlus](https://git.io/slp) provides options in the configuration for:
 
-- [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions)
+- [**Description/Motd**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#descriptions) with [RGB colors and gradients](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#rgb-colors)
 - [**Favicons**](https://github.com/Minecrell/ServerListPlus/wiki/Favicons) (Server icons): Load from files, URLs, or use the player's head for example
 - [**Maximum player count**](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#player-count)
 - [**Custom player slot format**](https://github.com/Minecrell/ServerListPlus/wiki/Player-Slots)
