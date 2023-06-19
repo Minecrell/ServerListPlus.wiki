@@ -1,4 +1,9 @@
-[ServerListPlus](http://git.io/slp) provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for Bukkit/Spigot and for BungeeCord servers.
+[ServerListPlus](http://git.io/slp) provides an easy-to-use configuration for almost everything possible using the server status ping. The plugin aims to become the universal solution for server status ping customization, available for:
+- Bukkit/Spigot/Paper
+- CanaryMod
+- Sponge
+- BungeeCord
+- Velocity
 
 **Note:** Unfortunately the wiki is no longer publicly editable because of abuse. Please create an issue if you would like to suggest a change!
 
@@ -9,9 +14,9 @@ All features of the plugin are explained on the dedicated [Features page](Featur
 You can download the plugin from these official download sites:
 - [GitHub Releases](http://git.io/slp-releases) (recommended)
 - [SpigotMC](http://www.spigotmc.org/resources/serverlistplus.241/)
-- [BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/) (Possibly outdated)
-- [Sponge](https://forums.spongepowered.org/t/7520?u=minecrell)
-- [Development Builds](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/) (unstable, not recommended)
+- [Sponge](https://ore.spongepowered.org/Minecrell/ServerListPlus)
+- [Development Builds](https://ci.codemc.org/job/Minecrell/job/ServerListPlus/) (experimental but usually stable, use this to get the latest updates)
+- ~~[BukkitDev](http://dev.bukkit.org/bukkit-plugins/serverlistplus/)~~ (**OUTDATED**)
 
 # Installation
 1.  Make sure you are either running a Bukkit, Spigot, Paper, BungeeCord, Waterfall or Sponge server. Other server implementations are currently not supported. (You can request a port to another implementation in the [issue tracker](http://git.io/slp-issues) of the project.)
