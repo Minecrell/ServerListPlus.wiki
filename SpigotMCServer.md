@@ -26,7 +26,7 @@ ServerListPlusServer runs independently from any server implementation as its ow
 The [features page in the wiki](https://github.com/Minecrell/ServerListPlus/wiki/Features) describes all features in detail.
 
 # Installation
-This is the standalone server of ServerListPlus that is independent from any server implementation. You can also install ServerListPlus [as plugin for Bukkit/Spigot/Paper/Folia, CanaryMod, Sponge, BungeeCord or Velocity](https://www.spigotmc.org/resources/serverlistplus.241/).
+This is the standalone server of ServerListPlus that is independent from any server implementation. You can also install ServerListPlus [as plugin for Bukkit/Spigot/Paper/Folia, BungeeCord, Velocity, Sponge or CanaryMod](https://www.spigotmc.org/resources/serverlistplus.241/).
 
 1.  Download the server-JAR and copy it to a folder.
 2.  Start the JAR from the command line, e.g. `java -jar server.jar`
