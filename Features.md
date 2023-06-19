@@ -4,7 +4,7 @@
 
 That's a full example of the server status ping configuration. It contains most of the provided features of the plugin. The plugin allows you to customize the following parts of the server status ping:
 
-- [**Description**](Status-Configuration#descriptions) (previously also called MotD): that's the main text in the example above. You can use up to 2 lines of text.
+- [**Description**](Status-Configuration#descriptions) (previously also called MotD): that's the main text in the example above. You can use up to 2 lines of text. You can also add [RGB colors and gradients](https://github.com/Minecrell/ServerListPlus/wiki/Status-Configuration#rgb-colors).
 - [**Favicon**](Favicons) (server icon): the icon on the left in the example. It's a 64x64 image you can configure in your configuration.
   - You can load them from multiple sources like files, URLs or you can use the player's head as your server icon!
 - [**Player Count**](Status-Configuration#player-count): The number of players online and the maximum number of players allowed to join the server at one time on the right in the example. You can set a randomized range of maximum player counts in your configuration.
