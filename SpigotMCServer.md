@@ -5,7 +5,7 @@
 ## Use cases
 ServerListPlusServer runs independently from any server implementation as its own server, and can be launched just like a Minecraft server by running the JAR file. Because of that, it can be used as a lightweight and fast server that only provides the status ping for the server list.
 
-- You can use it while your server is in construction and you don't want anyone to join to kindly remind them to stay patient.
+- You can use it while your server is in construction and you want remind everyone trying to join to stay patient.
 - You can use it as a placeholder for your real server while your server in under maintenance.
 
 ## Features
