@@ -2,6 +2,8 @@
 
 ![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
 
+**IMPORTANT NOTE:** ServerListPlus is no longer receiving new features and is only updated to fix bugs or compatibility issues.
+
 ## Use cases
 ServerListPlusServer runs independently from any server implementation as its own server, and can be launched just like a Minecraft server by running the JAR file. Because of that, it can be used as a lightweight and fast server that only provides the status ping for the server list.
 
