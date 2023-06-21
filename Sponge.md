@@ -1,6 +1,6 @@
 [ServerListPlus](https://git.io/slp) provides a simple but powerful configuration to customize the appearance of the server in the client's server list. It can change almost all parts of the status ping and even allows you to customize it per player.
 
-![](https://i.imgur.com/tOk5xZ2.png)
+![](https://user-images.githubusercontent.com/3035868/247523037-a87085f2-e37b-40af-a16a-b911c3cf0cba.png)
 
 **IMPORTANT NOTE:** ServerListPlus is no longer receiving new features and is only updated to fix bugs or compatibility issues.
 
