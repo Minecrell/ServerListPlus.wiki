@@ -1,6 +1,6 @@
 [ServerListPlus](https://www.spigotmc.org/resources/serverlistplus.241/) provides a simple but powerful configuration to customize the appearance of the server in the client's server list. It can change almost all parts of the status ping and even allows you to customize it per player. **ServerListPlusServer is a standalone implementation of ServerListPlus and can be run independently from any server implementation.**
 
-![](https://cloud.githubusercontent.com/assets/3035868/3996671/d00522a8-2937-11e4-9ced-6858df683990.png)
+![](https://user-images.githubusercontent.com/3035868/247523037-a87085f2-e37b-40af-a16a-b911c3cf0cba.png)
 
 **IMPORTANT NOTE:** ServerListPlus is no longer receiving new features and is only updated to fix bugs or compatibility issues.
 
