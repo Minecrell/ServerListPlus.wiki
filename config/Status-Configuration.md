@@ -42,7 +42,7 @@ For more information on the syntax, please refer to the [Configuration Usage pag
 You can use formatting codes for colors/formatting such as `&c` (red) or `&l` bold. See [Formatting codes on the Minecraft Wiki](https://minecraft.fandom.com/wiki/Formatting_codes) for details.
 
 ## RGB colors
-> **Note:** ServerListPlus 3.5.0 required (although it works sometimes with the alternative syntax on older versions). Until it's released you can [download the development builds](https://ci.codemc.io/job/Minecrell/job/ServerListPlus/). Please report if you find any issues. On Bukkit with ProtocolLib installed you need at least build 501 from https://ci.dmulloy2.net/job/ProtocolLib/.
+> **Note:** ServerListPlus 3.5.0 required.
 
 Minecraft 1.16 supports using arbitrary RGB colors in descriptions. They can also be used in ServerListPlus by using `&#rrggbb`, for example:
 
