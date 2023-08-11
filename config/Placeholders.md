@@ -71,7 +71,7 @@ The general syntax is: `%xxx(|format)(@locale)%`. Placeholders ending in `date` 
   ```
 
 ## [PlaceholderAPI]
-> **Experimental:** Requires [ServerListPlus v3.5.0](https://github.com/Minecrell/ServerListPlus/releases/tag/3.5.0) or newer (use the development builds).
+> **Experimental:** Requires [ServerListPlus v3.5.0](https://github.com/Minecrell/ServerListPlus/releases/tag/3.5.0) or newer.
 
 On Bukkit, you can use the placeholders provided by [PlaceholderAPI] (> 2.5k placeholders supported). A full list is available in the [PlaceholderAPI Wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). There are also integrations available for many other plugins.
 
