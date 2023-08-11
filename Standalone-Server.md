@@ -44,7 +44,7 @@ There are also a few specific options for the Server implementation only, inside
     ```
 
 ## Minecraft Version
-By default, the server will always look like it is outdated (and therefore display the outdated version name). If you want, you can configure ServerListPlus to send a particular _protocol version_ back. The protocol version is a numeric identifier for a particular Minecraft version. A list of protocol versions can be found here: https://wiki.vg/Protocol_version_numbers
+By default, the server will always look like it is outdated (and therefore display the outdated version name). If you want, you can configure ServerListPlus to send a particular _protocol version_. The protocol version is a numeric identifier for a particular Minecraft version. A list of protocol versions can be found here: https://wiki.vg/Protocol_version_numbers
 
 For example, to make the server appear as 1.16.5, you could use:
 
