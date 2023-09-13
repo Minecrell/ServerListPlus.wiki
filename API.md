@@ -63,7 +63,7 @@ First you need to implement the interface `net.minecrell.serverlistplus.core.pla
 Then get an instance of the Core (`ServerListPlusCore.getInstance()`) and set your ban provider `core.setBanProvider(new MyBanProvider());`. Make sure to initialize your plugin after ServerListPlus, or to register your ban provider after the initialization. `ServerListPlusCore.getInstance()` will return `null`, when you try it too early.
 
 # Maven repository
-ServerListPlus is available on the `repo.minecrell.net` Maven repository:
+ServerListPlus is available on the CodeMC Maven repository:
 
 ### Gradle
 
