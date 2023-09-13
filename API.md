@@ -70,14 +70,14 @@ ServerListPlus is available on the `repo.minecrell.net` Maven repository:
 ```gradle
 repositories {
     maven {
-        name = 'minecrell'
-        url = 'https://repo.minecrell.net/releases'
+        name = 'codemc-releases'
+        url = 'https://repo.codemc.io/repository/maven-releases/'
     }
 }
 
 dependencies {
-    compile 'net.minecrell:ServerListPlus:3.4.9' // Core
-    compile 'net.minecrell:ServerListPlus:3.4.9:<platform>' // e.g. 'Bukkit', includes core
+    compile 'net.minecrell:ServerListPlus:3.5.0' // Core
+    compile 'net.minecrell:ServerListPlus:3.5.0:<platform>' // e.g. 'Bukkit', includes core
 }
 ```
 
@@ -85,8 +85,8 @@ dependencies {
 ```xml
     <repositories>
         <repository>
-            <id>minecrell</id>
-            <url>https://repo.minecrell.net/snapshots</url>
+            <id>codemc-releases</id>
+            <url>https://repo.codemc.io/repository/maven-releases/</url>
         </repository>
     </repositories>
 
@@ -95,17 +95,17 @@ dependencies {
         <dependency>
             <groupId>net.minecrell</groupId>
             <artifactId>ServerListPlus</artifactId>
-            <version>3.4.9-SNAPSHOT</version>
+            <version>3.5.0</version>
         </dependency>
 
         <!-- e.g. 'Bukkit', includes core -->
         <dependency>
             <groupId>net.minecrell</groupId>
             <artifactId>ServerListPlus</artifactId>
-            <version>3.4.9- SNAPSHOT</version>
+            <version>3.5.0</version>
             <classifier>Bukkit</classifier>
         </dependency>
     </dependencies>
 ```
 
-> **Tip:** Snapshots are available at `https://repo.minecrell.net/snapshots`
+> **Tip:** Snapshots are available at `https://repo.codemc.io/repository/maven-snapshots/`
