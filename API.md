@@ -56,7 +56,7 @@ public void onLoad() {
 ```
 
 # Ban API
-> Requires ServerListPlus v3.5 or newer (not yet released, use the development builds for now).
+> Requires ServerListPlus v3.5 or newer.
 
 First you need to implement the interface `net.minecrell.serverlistplus.core.player.ban.BanProvider`.
 
